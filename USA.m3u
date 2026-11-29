@@ -819,33 +819,33 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858783&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858798&extension=ts&play_token=fE8kgv5gv3
 #EXTINF:-1 tvg-name="EARTHX TV HD" tvg-logo="https://live.fanmingming.com/tv/EARTHX TV HD.png" group-title="美国探险",EARTHX TV HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858792&extension=ts&play_token=BzMmYvCX1w
-#EXTINF:-1 tvg-name="HBO HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO HD [EAST].png" group-title="HBO",HBO HD [EAST]
+#EXTINF:-1 tvg-name="HBO HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO HD [EAST].png" group-title="HBO剧场",HBO HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855676&extension=ts&play_token=t27S2Ju3EQ
-#EXTINF:-1 tvg-name="HBO HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO HD [WEST].png" group-title="HBO",HBO HD [WEST]
+#EXTINF:-1 tvg-name="HBO HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO HD [WEST].png" group-title="HBO剧场",HBO HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855675&extension=ts&play_token=Knu5NzcOKg
-#EXTINF:-1 tvg-name="HBO 2 HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO 2 HD [EAST].png" group-title="HBO",HBO 2 HD [EAST]
+#EXTINF:-1 tvg-name="HBO 2 HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO 2 HD [EAST].png" group-title="HBO剧场",HBO 2 HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855674&extension=ts&play_token=11a4plm2cU
-#EXTINF:-1 tvg-name="HBO 2 HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO 2 HD [WEST].png" group-title="HBO",HBO 2 HD [WEST]
+#EXTINF:-1 tvg-name="HBO 2 HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO 2 HD [WEST].png" group-title="HBO剧场",HBO 2 HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855673&extension=ts&play_token=V8DECYtx3i
-#EXTINF:-1 tvg-name="HBO COMEDY HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO COMEDY HD [EAST].png" group-title="HBO",HBO COMEDY HD [EAST]
+#EXTINF:-1 tvg-name="HBO COMEDY HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO COMEDY HD [EAST].png" group-title="HBO剧场",HBO COMEDY HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855672&extension=ts&play_token=cqDrbnsWTM
-#EXTINF:-1 tvg-name="HBO COMEDY HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO COMEDY HD [WEST].png" group-title="HBO",HBO COMEDY HD [WEST]
+#EXTINF:-1 tvg-name="HBO COMEDY HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO COMEDY HD [WEST].png" group-title="HBO剧场",HBO COMEDY HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855671&extension=ts&play_token=mn0baB51Pt
-#EXTINF:-1 tvg-name="HBO FAMILY HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO FAMILY HD [EAST].png" group-title="HBO",HBO FAMILY HD [EAST]
+#EXTINF:-1 tvg-name="HBO FAMILY HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO FAMILY HD [EAST].png" group-title="HBO剧场",HBO FAMILY HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855670&extension=ts&play_token=6wdCZw5TAP
-#EXTINF:-1 tvg-name="HBO FAMILY HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO FAMILY HD [WEST].png" group-title="HBO",HBO FAMILY HD [WEST]
+#EXTINF:-1 tvg-name="HBO FAMILY HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO FAMILY HD [WEST].png" group-title="HBO剧场",HBO FAMILY HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855669&extension=ts&play_token=nNtzVqVFZd
-#EXTINF:-1 tvg-name="HBO ZONE HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO ZONE HD [EAST].png" group-title="HBO",HBO ZONE HD [EAST]
+#EXTINF:-1 tvg-name="HBO ZONE HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO ZONE HD [EAST].png" group-title="HBO剧场",HBO ZONE HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855666&extension=ts&play_token=ChAd4VAduN
-#EXTINF:-1 tvg-name="HBO ZONE HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO ZONE HD [WEST].png" group-title="HBO",HBO ZONE HD [WEST]
+#EXTINF:-1 tvg-name="HBO ZONE HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO ZONE HD [WEST].png" group-title="HBO剧场",HBO ZONE HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855665&extension=ts&play_token=hAO7BmK682
-#EXTINF:-1 tvg-name="HBO SIGNATURE HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO SIGNATURE HD [EAST].png" group-title="HBO",HBO SIGNATURE HD [EAST]
+#EXTINF:-1 tvg-name="HBO SIGNATURE HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO SIGNATURE HD [EAST].png" group-title="HBO剧场",HBO SIGNATURE HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855668&extension=ts&play_token=4Hs9LGdOOJ
-#EXTINF:-1 tvg-name="HBO SIGNATURE HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO SIGNATURE HD [WEST].png" group-title="HBO",HBO SIGNATURE HD [WEST]
+#EXTINF:-1 tvg-name="HBO SIGNATURE HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO SIGNATURE HD [WEST].png" group-title="HBO剧场",HBO SIGNATURE HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855667&extension=ts&play_token=BvTKfbCqwH
-#EXTINF:-1 tvg-name="HBO LATINO HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO LATINO HD [EAST].png" group-title="HBO",HBO LATINO HD [EAST]
+#EXTINF:-1 tvg-name="HBO LATINO HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/HBO LATINO HD [EAST].png" group-title="HBO剧场",HBO LATINO HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855664&extension=ts&play_token=IDvo6BwfC8
-#EXTINF:-1 tvg-name="HBO LATINO HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO LATINO HD [WEST].png" group-title="HBO",HBO LATINO HD [WEST]
+#EXTINF:-1 tvg-name="HBO LATINO HD [WEST]" tvg-logo="https://live.fanmingming.com/tv/HBO LATINO HD [WEST].png" group-title="HBO剧场",HBO LATINO HD [WEST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855663&extension=ts&play_token=1m2ib8NuZv
 #EXTINF:-1 tvg-name="SHOWTIME HD [EAST]" tvg-logo="https://live.fanmingming.com/tv/SHOWTIME HD [EAST].png" group-title="美国剧场",SHOWTIME HD [EAST]
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855713&extension=ts&play_token=gTxgEEO5VE
@@ -949,6 +949,346 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855723&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855730&extension=ts&play_token=HYs9N8eEvt
 #EXTINF:-1 tvg-name="PIXL HD" tvg-logo="https://live.fanmingming.com/tv/PIXL HD.png" group-title="美国电影",PIXL HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855729&extension=ts&play_token=eAtXxl0LCX
+#EXTINF:-1 tvg-name="ESPN HD" tvg-logo="https://live.fanmingming.com/tv/ESPN HD.png" group-title="美国体育",ESPN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858554&extension=ts&play_token=3pJKQ5F2C6
+#EXTINF:-1 tvg-name="ESPN 2 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN 2 HD.png" group-title="美国体育",ESPN 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858552&extension=ts&play_token=VsX0tsx6pK
+#EXTINF:-1 tvg-name="ESPN U HD" tvg-logo="https://live.fanmingming.com/tv/ESPN U HD.png" group-title="美国体育",ESPN U HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858550&extension=ts&play_token=M9NXZawoQL
+#EXTINF:-1 tvg-name="ESPN NEWS HD" tvg-logo="https://live.fanmingming.com/tv/ESPN NEWS HD.png" group-title="美国体育",ESPN NEWS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858551&extension=ts&play_token=9Z909BiGe4
+#EXTINF:-1 tvg-name="ESPN SEC NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/ESPN SEC NETWORK HD.png" group-title="美国体育",ESPN SEC NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858549&extension=ts&play_token=WzaqxTy7R9
+#EXTINF:-1 tvg-name="FOX SPORTS 1 HD" tvg-logo="https://live.fanmingming.com/tv/FOX SPORTS 1 HD.png" group-title="美国体育",FOX SPORTS 1 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858547&extension=ts&play_token=hK3QeYrlgG
+#EXTINF:-1 tvg-name="FOX SPORTS 2 HD" tvg-logo="https://live.fanmingming.com/tv/FOX SPORTS 2 HD.png" group-title="美国体育",FOX SPORTS 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858555&extension=ts&play_token=Y9oPCVRQ7H
+#EXTINF:-1 tvg-name="FOX SOCCER PLUS HD" tvg-logo="https://live.fanmingming.com/tv/FOX SOCCER PLUS HD.png" group-title="美国体育",FOX SOCCER PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858546&extension=ts&play_token=7QE8wWFGsA
+#EXTINF:-1 tvg-name="FOX SPORTS RACING" tvg-logo="https://live.fanmingming.com/tv/FOX SPORTS RACING.png" group-title="美国体育",FOX SPORTS RACING
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858544&extension=ts&play_token=EwJKgfTTh9
+#EXTINF:-1 tvg-name="BEIN SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS HD.png" group-title="美国体育",BEIN SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858543&extension=ts&play_token=c2kJJvID2w
+#EXTINF:-1 tvg-name="BEIN SPORTS HD [ESPANOL]" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS HD [ESPANOL].png" group-title="美国体育",BEIN SPORTS HD [ESPANOL]
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858541&extension=ts&play_token=nVETItXLV6
+#EXTINF:-1 tvg-name="BEIN SPORTS LA LIGA HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS LA LIGA HD.png" group-title="美国体育",BEIN SPORTS LA LIGA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858540&extension=ts&play_token=08CoBlyWrw
+#EXTINF:-1 tvg-name="BEIN SPORTS XTRA HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS XTRA HD.png" group-title="美国体育",BEIN SPORTS XTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858542&extension=ts&play_token=l6oWiEV3OF
+#EXTINF:-1 tvg-name="CBS SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/CBS SPORTS NETWORK HD.png" group-title="美国体育",CBS SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858539&extension=ts&play_token=jpmEH6buaQ
+#EXTINF:-1 tvg-name="FUBO SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/FUBO SPORTS NETWORK HD.png" group-title="美国体育",FUBO SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858538&extension=ts&play_token=b5RcPvTHpG
+#EXTINF:-1 tvg-name="MONUMENTAL SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/MONUMENTAL SPORTS NETWORK HD.png" group-title="美国体育",MONUMENTAL SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858537&extension=ts&play_token=LC4qcEhkSB
+#EXTINF:-1 tvg-name="ELEVEN SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/ELEVEN SPORTS HD.png" group-title="美国体育",ELEVEN SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858536&extension=ts&play_token=oJJN9fxtf5
+#EXTINF:-1 tvg-name="NFL NETWORK" tvg-logo="https://live.fanmingming.com/tv/NFL NETWORK.png" group-title="美国体育",NFL NETWORK
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858535&extension=ts&play_token=jifbCXeDvn
+#EXTINF:-1 tvg-name="NFL CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/NFL CHANNEL HD.png" group-title="美国体育",NFL CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858534&extension=ts&play_token=5ERMMpBIKF
+#EXTINF:-1 tvg-name="NBA TV HD" tvg-logo="https://live.fanmingming.com/tv/NBA TV HD.png" group-title="美国体育",NBA TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858533&extension=ts&play_token=O8kQ6sEZP6
+#EXTINF:-1 tvg-name="NBA BET HD" tvg-logo="https://live.fanmingming.com/tv/NBA BET HD.png" group-title="美国体育",NBA BET HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858532&extension=ts&play_token=bsSXJenC8Z
+#EXTINF:-1 tvg-name="MLB NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/MLB NETWORK HD.png" group-title="美国体育",MLB NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858531&extension=ts&play_token=NA06FLX0VW
+#EXTINF:-1 tvg-name="MLB STRIKE ZONE HD" tvg-logo="https://live.fanmingming.com/tv/MLB STRIKE ZONE HD.png" group-title="美国体育",MLB STRIKE ZONE HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858530&extension=ts&play_token=bGi3H4xGrP
+#EXTINF:-1 tvg-name="NHL NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/NHL NETWORK HD.png" group-title="美国体育",NHL NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858529&extension=ts&play_token=hzwDp5JQVW
+#EXTINF:-1 tvg-name="UFC CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/UFC CHANNEL HD.png" group-title="美国体育",UFC CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858528&extension=ts&play_token=FXvFbuO0VV
+#EXTINF:-1 tvg-name="UFC FIGHT PASS 24/7 HD" tvg-logo="https://live.fanmingming.com/tv/UFC FIGHT PASS 24/7 HD.png" group-title="美国体育",UFC FIGHT PASS 24/7 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858527&extension=ts&play_token=PIm6Li52GD
+#EXTINF:-1 tvg-name="FIGHT NETWORK HDF" tvg-logo="https://live.fanmingming.com/tv/FIGHT NETWORK HDF.png" group-title="美国体育",FIGHT NETWORK HDF
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858526&extension=ts&play_token=PRjBFJvwZy
+#EXTINF:-1 tvg-name="WWE HD" tvg-logo="https://live.fanmingming.com/tv/WWE HD.png" group-title="美国体育",WWE HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858525&extension=ts&play_token=mTIl30EF99
+#EXTINF:-1 tvg-name="GOL TV HD" tvg-logo="https://live.fanmingming.com/tv/GOL TV HD.png" group-title="美国体育",GOL TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858524&extension=ts&play_token=xI057shWF6
+#EXTINF:-1 tvg-name="TENNIS CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL HD.png" group-title="美国体育",TENNIS CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858523&extension=ts&play_token=Ec8dSLcY7Q
+#EXTINF:-1 tvg-name="TENNIS CHANNEL 2 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL 2 HD.png" group-title="美国体育",TENNIS CHANNEL 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858522&extension=ts&play_token=Khwm1rrf5f
+#EXTINF:-1 tvg-name="GOLF CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/GOLF CHANNEL HD.png" group-title="美国体育",GOLF CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858521&extension=ts&play_token=p3wjL6v8h2
+#EXTINF:-1 tvg-name="BILLIARD TV HD" tvg-logo="https://live.fanmingming.com/tv/BILLIARD TV HD.png" group-title="美国体育",BILLIARD TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858520&extension=ts&play_token=5Dh099GrsS
+#EXTINF:-1 tvg-name="POKER GO HD" tvg-logo="https://live.fanmingming.com/tv/POKER GO HD.png" group-title="美国体育",POKER GO HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858519&extension=ts&play_token=UJ82CDn5Bp
+#EXTINF:-1 tvg-name="STADIUM HD" tvg-logo="https://live.fanmingming.com/tv/STADIUM HD.png" group-title="美国体育",STADIUM HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858517&extension=ts&play_token=QPsgvTZjOS
+#EXTINF:-1 tvg-name="ALTITUDE SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/ALTITUDE SPORTS HD.png" group-title="美国体育",ALTITUDE SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858514&extension=ts&play_token=tWT5HxWHRm
+#EXTINF:-1 tvg-name="MSG HD" tvg-logo="https://live.fanmingming.com/tv/MSG HD.png" group-title="美国体育",MSG HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858647&extension=ts&play_token=GVwJ997Rpk
+#EXTINF:-1 tvg-name="MSG 2 HD" tvg-logo="https://live.fanmingming.com/tv/MSG 2 HD.png" group-title="美国体育",MSG 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858646&extension=ts&play_token=kMLK0EZ5gG
+#EXTINF:-1 tvg-name="MSG PLUS HD" tvg-logo="https://live.fanmingming.com/tv/MSG PLUS HD.png" group-title="美国体育",MSG PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858645&extension=ts&play_token=i6eAko0gjL
+#EXTINF:-1 tvg-name="MSG 2 PLUS HD" tvg-logo="https://live.fanmingming.com/tv/MSG 2 PLUS HD.png" group-title="美国体育",MSG 2 PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858644&extension=ts&play_token=9T5M2nf5c6
+#EXTINF:-1 tvg-name="MASN HD" tvg-logo="https://live.fanmingming.com/tv/MASN HD.png" group-title="美国体育",MASN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858649&extension=ts&play_token=t3fUdmlAUU
+#EXTINF:-1 tvg-name="MASN 2 HD" tvg-logo="https://live.fanmingming.com/tv/MASN 2 HD.png" group-title="美国体育",MASN 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858648&extension=ts&play_token=THKXBEhorB
+#EXTINF:-1 tvg-name="NESN HD" tvg-logo="https://live.fanmingming.com/tv/NESN HD.png" group-title="美国体育",NESN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858643&extension=ts&play_token=jzh6tWx6AM
+#EXTINF:-1 tvg-name="NESN PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NESN PLUS HD.png" group-title="美国体育",NESN PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858642&extension=ts&play_token=sHa11D3Lab
+#EXTINF:-1 tvg-name="BIG TEN NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/BIG TEN NETWORK HD.png" group-title="美国体育",BIG TEN NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858641&extension=ts&play_token=UtDWvEvZ30
+#EXTINF:-1 tvg-name="BIG TEN NETWORK 2 HD" tvg-logo="https://live.fanmingming.com/tv/BIG TEN NETWORK 2 HD.png" group-title="美国体育",BIG TEN NETWORK 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858640&extension=ts&play_token=Qk2XWyEinZ
+#EXTINF:-1 tvg-name="BIG TEN NETWORK 3 HD" tvg-logo="https://live.fanmingming.com/tv/BIG TEN NETWORK 3 HD.png" group-title="美国体育",BIG TEN NETWORK 3 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858639&extension=ts&play_token=rmvy0oMAT7
+#EXTINF:-1 tvg-name="BIG TEN NETWORK 4 HD" tvg-logo="https://live.fanmingming.com/tv/BIG TEN NETWORK 4 HD.png" group-title="美国体育",BIG TEN NETWORK 4 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858638&extension=ts&play_token=nmYiGdZQUZ
+#EXTINF:-1 tvg-name="BALLY SPORTS ARIZONA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS ARIZONA HD.png" group-title="美国体育",BALLY SPORTS ARIZONA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858631&extension=ts&play_token=J5frt90ClY
+#EXTINF:-1 tvg-name="BALLY SPORTS ARIZONA EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS ARIZONA EXTRA HD.png" group-title="美国体育",BALLY SPORTS ARIZONA EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858632&extension=ts&play_token=kbaUcc3xy8
+#EXTINF:-1 tvg-name="BALLY SPORTS DETROIT HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS DETROIT HD.png" group-title="美国体育",BALLY SPORTS DETROIT HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858628&extension=ts&play_token=rCFg2r1L9n
+#EXTINF:-1 tvg-name="BALLY SPORTS DETROIT PLUS HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS DETROIT PLUS HD.png" group-title="美国体育",BALLY SPORTS DETROIT PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858635&extension=ts&play_token=HO9aG7Iufu
+#EXTINF:-1 tvg-name="BALLY SPORTS DETROIT EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS DETROIT EXTRA HD.png" group-title="美国体育",BALLY SPORTS DETROIT EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858637&extension=ts&play_token=xsO0fTnm86
+#EXTINF:-1 tvg-name="BALLY SPORTS INDIANA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS INDIANA HD.png" group-title="美国体育",BALLY SPORTS INDIANA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858624&extension=ts&play_token=zL1kafBrfi
+#EXTINF:-1 tvg-name="BALLY SPORTS INDIANA EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS INDIANA EXTRA HD.png" group-title="美国体育",BALLY SPORTS INDIANA EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858623&extension=ts&play_token=Qse9AxTc0u
+#EXTINF:-1 tvg-name="BALLY SPORTS MIDWEST HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS MIDWEST HD.png" group-title="美国体育",BALLY SPORTS MIDWEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858621&extension=ts&play_token=f2EbNsfhfM
+#EXTINF:-1 tvg-name="BALLY SPORTS MIDWEST PLUS HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS MIDWEST PLUS HD.png" group-title="美国体育",BALLY SPORTS MIDWEST PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858620&extension=ts&play_token=9gY2snUbtL
+#EXTINF:-1 tvg-name="BALLY SPORTS OHIO HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS OHIO HD.png" group-title="美国体育",BALLY SPORTS OHIO HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858617&extension=ts&play_token=uika9QSpmB
+#EXTINF:-1 tvg-name="BALLY SPORTS OHIO EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS OHIO EXTRA HD.png" group-title="美国体育",BALLY SPORTS OHIO EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858616&extension=ts&play_token=0H0LQcqHRJ
+#EXTINF:-1 tvg-name="BALLY SPORTS OKLAHOMA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS OKLAHOMA HD.png" group-title="美国体育",BALLY SPORTS OKLAHOMA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858615&extension=ts&play_token=VewSXXHL33
+#EXTINF:-1 tvg-name="BALLY SPORTS OKLAHOMA PLUS" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS OKLAHOMA PLUS.png" group-title="美国体育",BALLY SPORTS OKLAHOMA PLUS
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858634&extension=ts&play_token=by8Uj1DT3E
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH WEST DALLAS HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH WEST DALLAS HD.png" group-title="美国体育",BALLY SPORTS SOUTH WEST DALLAS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858608&extension=ts&play_token=NXAhvUFrxi
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTHWEST DALLAS EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTHWEST DALLAS EXTRA HD.png" group-title="美国体育",BALLY SPORTS SOUTHWEST DALLAS EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858636&extension=ts&play_token=M8UmjqQYAZ
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH HD.png" group-title="美国体育",BALLY SPORTS SOUTH HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858612&extension=ts&play_token=BjJeKmyIHn
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH EXTRA HD.png" group-title="美国体育",BALLY SPORTS SOUTH EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858633&extension=ts&play_token=iORW3rHsgi
+#EXTINF:-1 tvg-name="BALLY SPORTS NORTH EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS NORTH EXTRA HD.png" group-title="美国体育",BALLY SPORTS NORTH EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858627&extension=ts&play_token=XDlcu2Npta
+#EXTINF:-1 tvg-name="BALLY SPORTS FLORIDA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS FLORIDA HD.png" group-title="美国体育",BALLY SPORTS FLORIDA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858626&extension=ts&play_token=gnr9EIg3YE
+#EXTINF:-1 tvg-name="BALLY SPORTS CAROLINA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS CAROLINA HD.png" group-title="美国体育",BALLY SPORTS CAROLINA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858630&extension=ts&play_token=CpqiJHnfqP
+#EXTINF:-1 tvg-name="BALLY SPORTS CINCINNATI HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS CINCINNATI HD.png" group-title="美国体育",BALLY SPORTS CINCINNATI HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858629&extension=ts&play_token=c6Sit6QJ83
+#EXTINF:-1 tvg-name="BALLY SPORTS GREAT LAKES HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS GREAT LAKES HD.png" group-title="美国体育",BALLY SPORTS GREAT LAKES HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858625&extension=ts&play_token=mnat9VU5nn
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH EAST GEORGIA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH EAST GEORGIA HD.png" group-title="美国体育",BALLY SPORTS SOUTH EAST GEORGIA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858611&extension=ts&play_token=vxsqB0e9wZ
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH EAST NORTH CAROLINA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH EAST NORTH CAROLINA HD.png" group-title="美国体育",BALLY SPORTS SOUTH EAST NORTH CAROLINA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858610&extension=ts&play_token=aOTtgA1QSo
+#EXTINF:-1 tvg-name="BALLY SPORTS SOUTH WEST HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOUTH WEST HD.png" group-title="美国体育",BALLY SPORTS SOUTH WEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858609&extension=ts&play_token=qacueQtcFJ
+#EXTINF:-1 tvg-name="BALLY SPORTS KANSAS CITY HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS KANSAS CITY HD.png" group-title="美国体育",BALLY SPORTS KANSAS CITY HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858622&extension=ts&play_token=oeOX5GnFMI
+#EXTINF:-1 tvg-name="BALLY SPORTS NEW ORLEANS HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS NEW ORLEANS HD.png" group-title="美国体育",BALLY SPORTS NEW ORLEANS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858619&extension=ts&play_token=4N6XhjsjX4
+#EXTINF:-1 tvg-name="BALLY SPORTS NORTH HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS NORTH HD.png" group-title="美国体育",BALLY SPORTS NORTH HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858618&extension=ts&play_token=FsyY6x7mKq
+#EXTINF:-1 tvg-name="BALLY SPORTS SAN DIEGO HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SAN DIEGO HD.png" group-title="美国体育",BALLY SPORTS SAN DIEGO HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858614&extension=ts&play_token=BoGGgzPAaG
+#EXTINF:-1 tvg-name="BALLY SPORTS SOCAL HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SOCAL HD.png" group-title="美国体育",BALLY SPORTS SOCAL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858613&extension=ts&play_token=8A4Lf3pAhQ
+#EXTINF:-1 tvg-name="BALLY SPORTS SUN NORTH FLORIDA HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS SUN NORTH FLORIDA HD.png" group-title="美国体育",BALLY SPORTS SUN NORTH FLORIDA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858607&extension=ts&play_token=527vKS6lEj
+#EXTINF:-1 tvg-name="BALLY SPORTS TENNESSEE HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS TENNESSEE HD.png" group-title="美国体育",BALLY SPORTS TENNESSEE HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858606&extension=ts&play_token=YxkwkVaBw6
+#EXTINF:-1 tvg-name="BALLY SPORTS WEST HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS WEST HD.png" group-title="美国体育",BALLY SPORTS WEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858605&extension=ts&play_token=QnApwY14fq
+#EXTINF:-1 tvg-name="BALLY SPORTS WISCONSIN HD" tvg-logo="https://live.fanmingming.com/tv/BALLY SPORTS WISCONSIN HD.png" group-title="美国体育",BALLY SPORTS WISCONSIN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858604&extension=ts&play_token=dPy0ehqZXY
+#EXTINF:-1 tvg-name="AT&T SPORTSNET PITTSBURGH HD" tvg-logo="https://live.fanmingming.com/tv/AT&T SPORTSNET PITTSBURGH HD.png" group-title="美国体育",AT&T SPORTSNET PITTSBURGH HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858603&extension=ts&play_token=WB5HZmlY1X
+#EXTINF:-1 tvg-name="AT&T SPORTSNET ROCKY MOUNTAIN HD" tvg-logo="https://live.fanmingming.com/tv/AT&T SPORTSNET ROCKY MOUNTAIN HD.png" group-title="美国体育",AT&T SPORTSNET ROCKY MOUNTAIN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858602&extension=ts&play_token=OszbtWFkw1
+#EXTINF:-1 tvg-name="AT&T SPORTSNET ROCKY MOUNTAIN PLUS HD" tvg-logo="https://live.fanmingming.com/tv/AT&T SPORTSNET ROCKY MOUNTAIN PLUS HD.png" group-title="美国体育",AT&T SPORTSNET ROCKY MOUNTAIN PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858601&extension=ts&play_token=atR7aVzEGh
+#EXTINF:-1 tvg-name="AT&T SPORTSNET ROCKY MOUNTAIN WEST HD" tvg-logo="https://live.fanmingming.com/tv/AT&T SPORTSNET ROCKY MOUNTAIN WEST HD.png" group-title="美国体育",AT&T SPORTSNET ROCKY MOUNTAIN WEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858600&extension=ts&play_token=9F1GhWMwaW
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 1 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 1 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 1 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858599&extension=ts&play_token=3FILl3Fu3L
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 2 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 2 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858598&extension=ts&play_token=CVtbfeRtNo
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 3 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 3 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 3 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858597&extension=ts&play_token=kAfgLET21S
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 4 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 4 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 4 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858596&extension=ts&play_token=XaVu3k2AGH
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 5 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 5 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 5 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858595&extension=ts&play_token=NAR0Do3iwe
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 6 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 6 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 6 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858594&extension=ts&play_token=lNxj0d3bsN
+#EXTINF:-1 tvg-name="ESPN COLLEGE EXTRA 7 HD" tvg-logo="https://live.fanmingming.com/tv/ESPN COLLEGE EXTRA 7 HD.png" group-title="美国体育",ESPN COLLEGE EXTRA 7 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858593&extension=ts&play_token=0brxHKbQYC
+#EXTINF:-1 tvg-name="BEIN SPORTS 4 HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS 4 HD.png" group-title="美国体育",BEIN SPORTS 4 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858592&extension=ts&play_token=n4FTldwFCz
+#EXTINF:-1 tvg-name="BEIN SPORTS 5 HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS 5 HD.png" group-title="美国体育",BEIN SPORTS 5 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858591&extension=ts&play_token=rJUMyemvpo
+#EXTINF:-1 tvg-name="BEIN SPORTS 6 HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS 6 HD.png" group-title="美国体育",BEIN SPORTS 6 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858590&extension=ts&play_token=z7xdagk7GR
+#EXTINF:-1 tvg-name="BEIN SPORTS 7 HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS 7 HD.png" group-title="美国体育",BEIN SPORTS 7 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858589&extension=ts&play_token=wb37OL5Ueu
+#EXTINF:-1 tvg-name="BEIN SPORTS 8 HD" tvg-logo="https://live.fanmingming.com/tv/BEIN SPORTS 8 HD.png" group-title="美国体育",BEIN SPORTS 8 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858588&extension=ts&play_token=yX2a341vGs
+#EXTINF:-1 tvg-name="NBC SPORTS PEACOCK HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS PEACOCK HD.png" group-title="美国体育",NBC SPORTS PEACOCK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858587&extension=ts&play_token=oqlmNRd47o
+#EXTINF:-1 tvg-name="NBC GOLF PASS HD" tvg-logo="https://live.fanmingming.com/tv/NBC GOLF PASS HD.png" group-title="美国体育",NBC GOLF PASS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858586&extension=ts&play_token=zYtDEXYRvd
+#EXTINF:-1 tvg-name="NBC SPORTS BAY AREA HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS BAY AREA HD.png" group-title="美国体育",NBC SPORTS BAY AREA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858585&extension=ts&play_token=hjow4aYLde
+#EXTINF:-1 tvg-name="NBC SPORTS BAY AREA PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS BAY AREA PLUS HD.png" group-title="美国体育",NBC SPORTS BAY AREA PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858584&extension=ts&play_token=83aRECq4OE
+#EXTINF:-1 tvg-name="NBC SPORTS BOSTON HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS BOSTON HD.png" group-title="美国体育",NBC SPORTS BOSTON HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858583&extension=ts&play_token=HQiBBRSi4a
+#EXTINF:-1 tvg-name="NBC SPORTS CALIFORNIA HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS CALIFORNIA HD.png" group-title="美国体育",NBC SPORTS CALIFORNIA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858582&extension=ts&play_token=USmXuVYZjr
+#EXTINF:-1 tvg-name="NBC SPORTS CALIFORNIA PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS CALIFORNIA PLUS HD.png" group-title="美国体育",NBC SPORTS CALIFORNIA PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858581&extension=ts&play_token=68Esu7cveu
+#EXTINF:-1 tvg-name="NBC SPORTS CHICAGO HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS CHICAGO HD.png" group-title="美国体育",NBC SPORTS CHICAGO HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858580&extension=ts&play_token=s5sbDCMrN9
+#EXTINF:-1 tvg-name="NBC SPORTS CHICAGO PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS CHICAGO PLUS HD.png" group-title="美国体育",NBC SPORTS CHICAGO PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858579&extension=ts&play_token=mH9l6fg0w0
+#EXTINF:-1 tvg-name="NBC SPORTS CHICAGO PLUS 2 HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS CHICAGO PLUS 2 HD.png" group-title="美国体育",NBC SPORTS CHICAGO PLUS 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858578&extension=ts&play_token=KN0Sp0ltEd
+#EXTINF:-1 tvg-name="NBC SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS NETWORK HD.png" group-title="美国体育",NBC SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858577&extension=ts&play_token=b9dMr3FYRY
+#EXTINF:-1 tvg-name="NBC SPORTS NORTH WEST HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS NORTH WEST HD.png" group-title="美国体育",NBC SPORTS NORTH WEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858576&extension=ts&play_token=KSSk17qd5B
+#EXTINF:-1 tvg-name="NBC SPORTS PHILADELPHIA HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS PHILADELPHIA HD.png" group-title="美国体育",NBC SPORTS PHILADELPHIA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858575&extension=ts&play_token=o1TfXgRoX9
+#EXTINF:-1 tvg-name="NBC SPORTS PHILADELPHIA PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS PHILADELPHIA PLUS HD.png" group-title="美国体育",NBC SPORTS PHILADELPHIA PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858574&extension=ts&play_token=9mhmxYAIj9
+#EXTINF:-1 tvg-name="NBC SPORTS WASHINGTON HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS WASHINGTON HD.png" group-title="美国体育",NBC SPORTS WASHINGTON HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858573&extension=ts&play_token=lzz1ojCnUq
+#EXTINF:-1 tvg-name="NBC SPORTS WASHINGTON PLUS HD" tvg-logo="https://live.fanmingming.com/tv/NBC SPORTS WASHINGTON PLUS HD.png" group-title="美国体育",NBC SPORTS WASHINGTON PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858572&extension=ts&play_token=efytbWeWni
+#EXTINF:-1 tvg-name="PAC-12 ARIZONA HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 ARIZONA HD.png" group-title="美国体育",PAC-12 ARIZONA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858571&extension=ts&play_token=AAcKoxaTe7
+#EXTINF:-1 tvg-name="PAC-12 BAY AREA HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 BAY AREA HD.png" group-title="美国体育",PAC-12 BAY AREA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858570&extension=ts&play_token=c9mj0HafsY
+#EXTINF:-1 tvg-name="PAC-12 LOS ANGELES HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 LOS ANGELES HD.png" group-title="美国体育",PAC-12 LOS ANGELES HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858569&extension=ts&play_token=AGhETeThmc
+#EXTINF:-1 tvg-name="PAC-12 MOUNTAIN HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 MOUNTAIN HD.png" group-title="美国体育",PAC-12 MOUNTAIN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858568&extension=ts&play_token=NYokU0nkpB
+#EXTINF:-1 tvg-name="PAC-12 NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 NETWORK HD.png" group-title="美国体育",PAC-12 NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858567&extension=ts&play_token=ejKwFBRMCG
+#EXTINF:-1 tvg-name="PAC-12 OREGON HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 OREGON HD.png" group-title="美国体育",PAC-12 OREGON HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858566&extension=ts&play_token=MSLRNQivqx
+#EXTINF:-1 tvg-name="PAC-12 OREGON 2 HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 OREGON 2 HD.png" group-title="美国体育",PAC-12 OREGON 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858565&extension=ts&play_token=Ki5qdrFIrk
+#EXTINF:-1 tvg-name="PAC-12 WASHINGTON HD" tvg-logo="https://live.fanmingming.com/tv/PAC-12 WASHINGTON HD.png" group-title="美国体育",PAC-12 WASHINGTON HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858564&extension=ts&play_token=OvYOvPkJyN
+#EXTINF:-1 tvg-name="ROOT SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/ROOT SPORTS HD.png" group-title="美国体育",ROOT SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858694&extension=ts&play_token=GL5Pujdf6E
+#EXTINF:-1 tvg-name="ROOT SPORTS NORTH WEST PLUS HD" tvg-logo="https://live.fanmingming.com/tv/ROOT SPORTS NORTH WEST PLUS HD.png" group-title="美国体育",ROOT SPORTS NORTH WEST PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858693&extension=ts&play_token=zD0PaXpaoh
+#EXTINF:-1 tvg-name="ROOT SPORTS PLUS HD" tvg-logo="https://live.fanmingming.com/tv/ROOT SPORTS PLUS HD.png" group-title="美国体育",ROOT SPORTS PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858692&extension=ts&play_token=jxaa9JMdbQ
+#EXTINF:-1 tvg-name="ROOT SPORTS PLUS 2 HD" tvg-logo="https://live.fanmingming.com/tv/ROOT SPORTS PLUS 2 HD.png" group-title="美国体育",ROOT SPORTS PLUS 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858691&extension=ts&play_token=Jey4mgODF8
+#EXTINF:-1 tvg-name="SPORTSNET NEW YORK HD" tvg-logo="https://live.fanmingming.com/tv/SPORTSNET NEW YORK HD.png" group-title="美国体育",SPORTSNET NEW YORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858690&extension=ts&play_token=0JkJ7SfS2Y
+#EXTINF:-1 tvg-name="SPORTSNET NEW YORK SNY HD" tvg-logo="https://live.fanmingming.com/tv/SPORTSNET NEW YORK SNY HD.png" group-title="美国体育",SPORTSNET NEW YORK SNY HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858689&extension=ts&play_token=SlCkn32wkO
+#EXTINF:-1 tvg-name="SPECTRUM SPORTSNET LA DODGERS HD" tvg-logo="https://live.fanmingming.com/tv/SPECTRUM SPORTSNET LA DODGERS HD.png" group-title="美国体育",SPECTRUM SPORTSNET LA DODGERS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858697&extension=ts&play_token=LlIeQvi8JJ
+#EXTINF:-1 tvg-name="SPECTRUM SPORTSNET LAKERS HD" tvg-logo="https://live.fanmingming.com/tv/SPECTRUM SPORTSNET LAKERS HD.png" group-title="美国体育",SPECTRUM SPORTSNET LAKERS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858696&extension=ts&play_token=kgscA2VAT7
+#EXTINF:-1 tvg-name="SPECTRUM SPORTSNET LAKERS ALTERNATE HD" tvg-logo="https://live.fanmingming.com/tv/SPECTRUM SPORTSNET LAKERS ALTERNATE HD.png" group-title="美国体育",SPECTRUM SPORTSNET LAKERS ALTERNATE HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858695&extension=ts&play_token=GVTAUVbkJB
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 1 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 1 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 1 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858688&extension=ts&play_token=240oc69dl3
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 2 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 2 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858687&extension=ts&play_token=DLClwjVomX
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 3 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 3 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 3 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858686&extension=ts&play_token=rFVSd1FF1K
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 4 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 4 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 4 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858685&extension=ts&play_token=KUUc2LeyAL
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 5 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 5 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 5 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858684&extension=ts&play_token=mz1Go9Xiys
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 6 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 6 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 6 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858683&extension=ts&play_token=lD5xh5jajL
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 7 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 7 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 7 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858682&extension=ts&play_token=fpSTTS0UwH
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 8 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 8 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 8 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858681&extension=ts&play_token=kzxzzbwFZq
+#EXTINF:-1 tvg-name="TENNIS CHANNEL PLUS 9 HD" tvg-logo="https://live.fanmingming.com/tv/TENNIS CHANNEL PLUS 9 HD.png" group-title="美国体育",TENNIS CHANNEL PLUS 9 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858680&extension=ts&play_token=lC60jNgbr7
+#EXTINF:-1 tvg-name="TVG NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/TVG NETWORK HD.png" group-title="美国体育",TVG NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858679&extension=ts&play_token=mrtcniAgCZ
+#EXTINF:-1 tvg-name="TVG 2 NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/TVG 2 NETWORK HD.png" group-title="美国体育",TVG 2 NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858678&extension=ts&play_token=ZmYgYhZllC
+#EXTINF:-1 tvg-name="WILLOW CRICKET HD" tvg-logo="https://live.fanmingming.com/tv/WILLOW CRICKET HD.png" group-title="美国体育",WILLOW CRICKET HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858677&extension=ts&play_token=mvD6FGnWYn
+#EXTINF:-1 tvg-name="WILLOW CRICKET EXTRA HD" tvg-logo="https://live.fanmingming.com/tv/WILLOW CRICKET EXTRA HD.png" group-title="美国体育",WILLOW CRICKET EXTRA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858676&extension=ts&play_token=I1Dcpg9nxN
+#EXTINF:-1 tvg-name="NLSE HD" tvg-logo="https://live.fanmingming.com/tv/NLSE HD.png" group-title="美国体育",NLSE HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858675&extension=ts&play_token=0NSr0taVSu
+#EXTINF:-1 tvg-name="TRILLER TV HD" tvg-logo="https://live.fanmingming.com/tv/TRILLER TV HD.png" group-title="美国体育",TRILLER TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858674&extension=ts&play_token=ZjZxvGznpo
+#EXTINF:-1 tvg-name="SNY SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/SNY SPORTS HD.png" group-title="美国体育",SNY SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858673&extension=ts&play_token=SOiaylF8y7
+#EXTINF:-1 tvg-name="GSN WEST HD" tvg-logo="https://live.fanmingming.com/tv/GSN WEST HD.png" group-title="美国体育",GSN WEST HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858672&extension=ts&play_token=ykIBIwkD2X
+#EXTINF:-1 tvg-name="MSGSN HD" tvg-logo="https://live.fanmingming.com/tv/MSGSN HD.png" group-title="美国体育",MSGSN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858671&extension=ts&play_token=9FOc72WkwA
+#EXTINF:-1 tvg-name="SPACE CITY HOME NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/SPACE CITY HOME NETWORK HD.png" group-title="美国体育",SPACE CITY HOME NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858670&extension=ts&play_token=oJbmRyyljo
+#EXTINF:-1 tvg-name="BARSTOOL SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/BARSTOOL SPORTS HD.png" group-title="美国体育",BARSTOOL SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858669&extension=ts&play_token=rjjBusFEoi
+#EXTINF:-1 tvg-name="FAN DUEL RACING HD" tvg-logo="https://live.fanmingming.com/tv/FAN DUEL RACING HD.png" group-title="美国体育",FAN DUEL RACING HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858668&extension=ts&play_token=kF9tj7SKRw
+#EXTINF:-1 tvg-name="FAN DUEAL TV HD" tvg-logo="https://live.fanmingming.com/tv/FAN DUEAL TV HD.png" group-title="美国体育",FAN DUEAL TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858667&extension=ts&play_token=xitpwxGIBX
+#EXTINF:-1 tvg-name="FNTSY SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/FNTSY SPORTS NETWORK HD.png" group-title="美国体育",FNTSY SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858666&extension=ts&play_token=Ts9iK2kizf
+#EXTINF:-1 tvg-name="GINX TV HD" tvg-logo="https://live.fanmingming.com/tv/GINX TV HD.png" group-title="美国体育",GINX TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858665&extension=ts&play_token=JV8TrVIJz1
+#EXTINF:-1 tvg-name="HUNT CHANNEL HDH" tvg-logo="https://live.fanmingming.com/tv/HUNT CHANNEL HDH.png" group-title="美国体育",HUNT CHANNEL HDH
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858664&extension=ts&play_token=9GjHnGGyv9
+#EXTINF:-1 tvg-name="IMPACT WRESTLING CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/IMPACT WRESTLING CHANNEL HD.png" group-title="美国体育",IMPACT WRESTLING CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858663&extension=ts&play_token=WojMDFEK5D
+#EXTINF:-1 tvg-name="LONGHORN NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/LONGHORN NETWORK HD.png" group-title="美国体育",LONGHORN NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858662&extension=ts&play_token=EfDIpGZ1Mc
+#EXTINF:-1 tvg-name="MARQUEE SPORTS NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/MARQUEE SPORTS NETWORK HD.png" group-title="美国体育",MARQUEE SPORTS NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858661&extension=ts&play_token=aCx1FtObje
+#EXTINF:-1 tvg-name="PLAYERS TV HD" tvg-logo="https://live.fanmingming.com/tv/PLAYERS TV HD.png" group-title="美国体育",PLAYERS TV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858660&extension=ts&play_token=30wqg0NFys
+#EXTINF:-1 tvg-name="PX SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/PX SPORTS HD.png" group-title="美国体育",PX SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858659&extension=ts&play_token=ad7vbQGD1g
+#EXTINF:-1 tvg-name="SPORTSGRID HD" tvg-logo="https://live.fanmingming.com/tv/SPORTSGRID HD.png" group-title="美国体育",SPORTSGRID HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858658&extension=ts&play_token=nt3yy4kBfe
+#EXTINF:-1 tvg-name="SPORTSMAN HD" tvg-logo="https://live.fanmingming.com/tv/SPORTSMAN HD.png" group-title="美国体育",SPORTSMAN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858657&extension=ts&play_token=grv9EnpxeY
+#EXTINF:-1 tvg-name="TCN SPORTS PHILADELFIA HD" tvg-logo="https://live.fanmingming.com/tv/TCN SPORTS PHILADELFIA HD.png" group-title="美国体育",TCN SPORTS PHILADELFIA HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858656&extension=ts&play_token=VaPfOddy7j
+#EXTINF:-1 tvg-name="TYC SPORTS HD" tvg-logo="https://live.fanmingming.com/tv/TYC SPORTS HD.png" group-title="美国体育",TYC SPORTS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858655&extension=ts&play_token=jnskINy3uB
+#EXTINF:-1 tvg-name="VSIN HD" tvg-logo="https://live.fanmingming.com/tv/VSIN HD.png" group-title="美国体育",VSIN HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858654&extension=ts&play_token=NdZKeOQRcW
+#EXTINF:-1 tvg-name="WORLD FISHING NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/WORLD FISHING NETWORK HD.png" group-title="美国体育",WORLD FISHING NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858653&extension=ts&play_token=Yaqgk6Z3b9
+#EXTINF:-1 tvg-name="YES NETWORK HD" tvg-logo="https://live.fanmingming.com/tv/YES NETWORK HD.png" group-title="美国体育",YES NETWORK HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858652&extension=ts&play_token=QTEmXdLPnn
+#EXTINF:-1 tvg-name="NFL RED ZONE" tvg-logo="https://live.fanmingming.com/tv/NFL RED ZONE.png" group-title="美国体育",NFL RED ZONE
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858651&extension=ts&play_token=kWTwvvBahn
+#EXTINF:-1 tvg-name="OLYMPIC CHANNEL HD" tvg-logo="https://live.fanmingming.com/tv/OLYMPIC CHANNEL HD.png" group-title="美国体育",OLYMPIC CHANNEL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=858650&extension=ts&play_token=EraqROl4uA
 #EXTINF:-1 tvg-name="FOX NEWS HD" tvg-logo="https://live.fanmingming.com/tv/FOX NEWS HD.png" group-title="美国新闻",FOX NEWS HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855338&extension=ts&play_token=0y5HBnWK8E
 #EXTINF:-1 tvg-name="CNN HD" tvg-logo="https://live.fanmingming.com/tv/CNN HD.png" group-title="美国新闻",CNN HD
@@ -1109,6 +1449,8 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855278&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855277&extension=ts&play_token=jaLAdZqHfi
 #EXTINF:-1 tvg-name="7 NEWS BOSTON HD (WHDH)" tvg-logo="https://live.fanmingming.com/tv/7 NEWS BOSTON HD (WHDH).png" group-title="美国新闻",7 NEWS BOSTON HD (WHDH)
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=855259&extension=ts&play_token=GegEdNCyrU
+
+
 #EXTINF:-1 tvg-name="NPO 1" tvg-logo="https://live.fanmingming.com/tv/NPO 1.png" group-title="荷兰综合",NPO 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=237461&extension=ts&play_token=GFOI1QGYHV
 #EXTINF:-1 tvg-name="NPO 2" tvg-logo="https://live.fanmingming.com/tv/NPO 2.png" group-title="荷兰综合",NPO 2
@@ -1333,211 +1675,211 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=237571&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=237572&extension=ts&play_token=hujcalHyTY
 #EXTINF:-1 tvg-name="RTV-7" tvg-logo="https://live.fanmingming.com/tv/RTV-7.png" group-title="荷兰国际",RTV-7
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=237577&extension=ts&play_token=h4gVT4aOx6
-#EXTINF:-1 tvg-name="NPO 1" tvg-logo="https://live.fanmingming.com/tv/NPO 1.png" group-title="荷兰",NPO 1
+#EXTINF:-1 tvg-name="NPO 1" tvg-logo="https://live.fanmingming.com/tv/NPO 1.png" group-title="荷兰4K",NPO 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548096&extension=ts&play_token=xZ9Jcvq9vg
-#EXTINF:-1 tvg-name="NPO 2" tvg-logo="https://live.fanmingming.com/tv/NPO 2.png" group-title="荷兰",NPO 2
+#EXTINF:-1 tvg-name="NPO 2" tvg-logo="https://live.fanmingming.com/tv/NPO 2.png" group-title="荷兰4K",NPO 2
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548095&extension=ts&play_token=cN1VgqGUZn
-#EXTINF:-1 tvg-name="NPO 3" tvg-logo="https://live.fanmingming.com/tv/NPO 3.png" group-title="荷兰",NPO 3
+#EXTINF:-1 tvg-name="NPO 3" tvg-logo="https://live.fanmingming.com/tv/NPO 3.png" group-title="荷兰4K",NPO 3
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548094&extension=ts&play_token=zzogXQELBZ
-#EXTINF:-1 tvg-name="RTL 4" tvg-logo="https://live.fanmingming.com/tv/RTL 4.png" group-title="荷兰",RTL 4
+#EXTINF:-1 tvg-name="RTL 4" tvg-logo="https://live.fanmingming.com/tv/RTL 4.png" group-title="荷兰4K",RTL 4
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548093&extension=ts&play_token=HNSmWYdI5a
-#EXTINF:-1 tvg-name="RTL 5" tvg-logo="https://live.fanmingming.com/tv/RTL 5.png" group-title="荷兰",RTL 5
+#EXTINF:-1 tvg-name="RTL 5" tvg-logo="https://live.fanmingming.com/tv/RTL 5.png" group-title="荷兰4K",RTL 5
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548092&extension=ts&play_token=0TooazwDz2
-#EXTINF:-1 tvg-name="SBS 6" tvg-logo="https://live.fanmingming.com/tv/SBS 6.png" group-title="荷兰",SBS 6
+#EXTINF:-1 tvg-name="SBS 6" tvg-logo="https://live.fanmingming.com/tv/SBS 6.png" group-title="荷兰4K",SBS 6
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548083&extension=ts&play_token=zyZo44clp1
-#EXTINF:-1 tvg-name="RTL 7" tvg-logo="https://live.fanmingming.com/tv/RTL 7.png" group-title="荷兰",RTL 7
+#EXTINF:-1 tvg-name="RTL 7" tvg-logo="https://live.fanmingming.com/tv/RTL 7.png" group-title="荷兰4K",RTL 7
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548091&extension=ts&play_token=vNm8GdwyR0
-#EXTINF:-1 tvg-name="RTL 8" tvg-logo="https://live.fanmingming.com/tv/RTL 8.png" group-title="荷兰",RTL 8
+#EXTINF:-1 tvg-name="RTL 8" tvg-logo="https://live.fanmingming.com/tv/RTL 8.png" group-title="荷兰4K",RTL 8
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548090&extension=ts&play_token=y00wQS6rPY
-#EXTINF:-1 tvg-name="SBS 9" tvg-logo="https://live.fanmingming.com/tv/SBS 9.png" group-title="荷兰",SBS 9
+#EXTINF:-1 tvg-name="SBS 9" tvg-logo="https://live.fanmingming.com/tv/SBS 9.png" group-title="荷兰4K",SBS 9
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548082&extension=ts&play_token=sb2AuL132n
-#EXTINF:-1 tvg-name="VIAPLAY TV" tvg-logo="https://live.fanmingming.com/tv/VIAPLAY TV.png" group-title="荷兰",VIAPLAY TV
+#EXTINF:-1 tvg-name="VIAPLAY TV" tvg-logo="https://live.fanmingming.com/tv/VIAPLAY TV.png" group-title="荷兰4K",VIAPLAY TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=1152825&extension=ts&play_token=EbZbzo47u6
-#EXTINF:-1 tvg-name="VIAPLAY TV+" tvg-logo="https://live.fanmingming.com/tv/VIAPLAY TV+.png" group-title="荷兰",VIAPLAY TV+
+#EXTINF:-1 tvg-name="VIAPLAY TV+" tvg-logo="https://live.fanmingming.com/tv/VIAPLAY TV+.png" group-title="荷兰4K",VIAPLAY TV+
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=1157578&extension=ts&play_token=xcsla8LYlV
-#EXTINF:-1 tvg-name="NET 5" tvg-logo="https://live.fanmingming.com/tv/NET 5.png" group-title="荷兰",NET 5
+#EXTINF:-1 tvg-name="NET 5" tvg-logo="https://live.fanmingming.com/tv/NET 5.png" group-title="荷兰4K",NET 5
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548018&extension=ts&play_token=ZUhHtlrLrB
-#EXTINF:-1 tvg-name="RTL Z" tvg-logo="https://live.fanmingming.com/tv/RTL Z.png" group-title="荷兰",RTL Z
+#EXTINF:-1 tvg-name="RTL Z" tvg-logo="https://live.fanmingming.com/tv/RTL Z.png" group-title="荷兰4K",RTL Z
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548086&extension=ts&play_token=mZHMT537CU
-#EXTINF:-1 tvg-name="VERONICA / DISNEY XD" tvg-logo="https://live.fanmingming.com/tv/VERONICA / DISNEY XD.png" group-title="荷兰",VERONICA / DISNEY XD
+#EXTINF:-1 tvg-name="VERONICA / DISNEY XD" tvg-logo="https://live.fanmingming.com/tv/VERONICA / DISNEY XD.png" group-title="荷兰4K",VERONICA / DISNEY XD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548081&extension=ts&play_token=7e9QTZcONX
-#EXTINF:-1 tvg-name="NPO 1 EXTRA" tvg-logo="https://live.fanmingming.com/tv/NPO 1 EXTRA.png" group-title="荷兰",NPO 1 EXTRA
+#EXTINF:-1 tvg-name="NPO 1 EXTRA" tvg-logo="https://live.fanmingming.com/tv/NPO 1 EXTRA.png" group-title="荷兰4K",NPO 1 EXTRA
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548013&extension=ts&play_token=1i0QSrQgQT
-#EXTINF:-1 tvg-name="NPO 2 EXTRA" tvg-logo="https://live.fanmingming.com/tv/NPO 2 EXTRA.png" group-title="荷兰",NPO 2 EXTRA
+#EXTINF:-1 tvg-name="NPO 2 EXTRA" tvg-logo="https://live.fanmingming.com/tv/NPO 2 EXTRA.png" group-title="荷兰4K",NPO 2 EXTRA
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548012&extension=ts&play_token=jGBP32aVqh
-#EXTINF:-1 tvg-name="NPO POLITIEK EN NIEUWS" tvg-logo="https://live.fanmingming.com/tv/NPO POLITIEK EN NIEUWS.png" group-title="荷兰",NPO POLITIEK EN NIEUWS
+#EXTINF:-1 tvg-name="NPO POLITIEK EN NIEUWS" tvg-logo="https://live.fanmingming.com/tv/NPO POLITIEK EN NIEUWS.png" group-title="荷兰4K",NPO POLITIEK EN NIEUWS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548011&extension=ts&play_token=s3PYFYdlQH
-#EXTINF:-1 tvg-name="NICKELODEON" tvg-logo="https://live.fanmingming.com/tv/NICKELODEON.png" group-title="荷兰",NICKELODEON
+#EXTINF:-1 tvg-name="NICKELODEON" tvg-logo="https://live.fanmingming.com/tv/NICKELODEON.png" group-title="荷兰4K",NICKELODEON
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548015&extension=ts&play_token=pQVVQox8Ia
-#EXTINF:-1 tvg-name="NICK TOONS" tvg-logo="https://live.fanmingming.com/tv/NICK TOONS.png" group-title="荷兰",NICK TOONS
+#EXTINF:-1 tvg-name="NICK TOONS" tvg-logo="https://live.fanmingming.com/tv/NICK TOONS.png" group-title="荷兰4K",NICK TOONS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548014&extension=ts&play_token=aoVVorZmFi
-#EXTINF:-1 tvg-name="NICK JR" tvg-logo="https://live.fanmingming.com/tv/NICK JR.png" group-title="荷兰",NICK JR
+#EXTINF:-1 tvg-name="NICK JR" tvg-logo="https://live.fanmingming.com/tv/NICK JR.png" group-title="荷兰4K",NICK JR
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548017&extension=ts&play_token=hzcct8xEcQ
-#EXTINF:-1 tvg-name="DISNEY CHANNEL" tvg-logo="https://live.fanmingming.com/tv/DISNEY CHANNEL.png" group-title="荷兰",DISNEY CHANNEL
+#EXTINF:-1 tvg-name="DISNEY CHANNEL" tvg-logo="https://live.fanmingming.com/tv/DISNEY CHANNEL.png" group-title="荷兰4K",DISNEY CHANNEL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548035&extension=ts&play_token=c80kLKyTE9
-#EXTINF:-1 tvg-name="DREAMWORKS" tvg-logo="https://live.fanmingming.com/tv/DREAMWORKS.png" group-title="荷兰",DREAMWORKS
+#EXTINF:-1 tvg-name="DREAMWORKS" tvg-logo="https://live.fanmingming.com/tv/DREAMWORKS.png" group-title="荷兰4K",DREAMWORKS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=668600&extension=ts&play_token=rLXNGnJcKG
-#EXTINF:-1 tvg-name="CARTOON NETWORK" tvg-logo="https://live.fanmingming.com/tv/CARTOON NETWORK.png" group-title="荷兰",CARTOON NETWORK
+#EXTINF:-1 tvg-name="CARTOON NETWORK" tvg-logo="https://live.fanmingming.com/tv/CARTOON NETWORK.png" group-title="荷兰4K",CARTOON NETWORK
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548042&extension=ts&play_token=6kvmJ6fTaD
-#EXTINF:-1 tvg-name="CARTOONITO" tvg-logo="https://live.fanmingming.com/tv/CARTOONITO.png" group-title="荷兰",CARTOONITO
+#EXTINF:-1 tvg-name="CARTOONITO" tvg-logo="https://live.fanmingming.com/tv/CARTOONITO.png" group-title="荷兰4K",CARTOONITO
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548044&extension=ts&play_token=4MPcFkeoZF
-#EXTINF:-1 tvg-name="RTL TELEKIDS" tvg-logo="https://live.fanmingming.com/tv/RTL TELEKIDS.png" group-title="荷兰",RTL TELEKIDS
+#EXTINF:-1 tvg-name="RTL TELEKIDS" tvg-logo="https://live.fanmingming.com/tv/RTL TELEKIDS.png" group-title="荷兰4K",RTL TELEKIDS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548087&extension=ts&play_token=y33xNb8pxJ
-#EXTINF:-1 tvg-name="BABY TV" tvg-logo="https://live.fanmingming.com/tv/BABY TV.png" group-title="荷兰",BABY TV
+#EXTINF:-1 tvg-name="BABY TV" tvg-logo="https://live.fanmingming.com/tv/BABY TV.png" group-title="荷兰4K",BABY TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548049&extension=ts&play_token=ai1MXPw0BV
-#EXTINF:-1 tvg-name="MOONBUG" tvg-logo="https://live.fanmingming.com/tv/MOONBUG.png" group-title="荷兰",MOONBUG
+#EXTINF:-1 tvg-name="MOONBUG" tvg-logo="https://live.fanmingming.com/tv/MOONBUG.png" group-title="荷兰4K",MOONBUG
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=1152809&extension=ts&play_token=n2JgszMby8
-#EXTINF:-1 tvg-name="CANAL+ ACTION" tvg-logo="https://live.fanmingming.com/tv/CANAL+ ACTION.png" group-title="荷兰",CANAL+ ACTION
+#EXTINF:-1 tvg-name="CANAL+ ACTION" tvg-logo="https://live.fanmingming.com/tv/CANAL+ ACTION.png" group-title="荷兰4K",CANAL+ ACTION
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=701736&extension=ts&play_token=v9F3gJWnQ8
-#EXTINF:-1 tvg-name="CANAL+ ACTION 2" tvg-logo="https://live.fanmingming.com/tv/CANAL+ ACTION 2.png" group-title="荷兰",CANAL+ ACTION 2
+#EXTINF:-1 tvg-name="CANAL+ ACTION 2" tvg-logo="https://live.fanmingming.com/tv/CANAL+ ACTION 2.png" group-title="荷兰4K",CANAL+ ACTION 2
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=863008&extension=ts&play_token=6veBGMkOmx
-#EXTINF:-1 tvg-name="FILMBOX" tvg-logo="https://live.fanmingming.com/tv/FILMBOX.png" group-title="荷兰",FILMBOX
+#EXTINF:-1 tvg-name="FILMBOX" tvg-logo="https://live.fanmingming.com/tv/FILMBOX.png" group-title="荷兰4K",FILMBOX
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=712859&extension=ts&play_token=HIaJyLAAfr
-#EXTINF:-1 tvg-name="FILM1 PREMIERE" tvg-logo="https://live.fanmingming.com/tv/FILM1 PREMIERE.png" group-title="荷兰",FILM1 PREMIERE
+#EXTINF:-1 tvg-name="FILM1 PREMIERE" tvg-logo="https://live.fanmingming.com/tv/FILM1 PREMIERE.png" group-title="荷兰4K",FILM1 PREMIERE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548077&extension=ts&play_token=WudyWI59J3
-#EXTINF:-1 tvg-name="FILM1 ACTION" tvg-logo="https://live.fanmingming.com/tv/FILM1 ACTION.png" group-title="荷兰",FILM1 ACTION
+#EXTINF:-1 tvg-name="FILM1 ACTION" tvg-logo="https://live.fanmingming.com/tv/FILM1 ACTION.png" group-title="荷兰4K",FILM1 ACTION
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548080&extension=ts&play_token=TNXFqFvb7Z
-#EXTINF:-1 tvg-name="FILM1 FAMILY" tvg-logo="https://live.fanmingming.com/tv/FILM1 FAMILY.png" group-title="荷兰",FILM1 FAMILY
+#EXTINF:-1 tvg-name="FILM1 FAMILY" tvg-logo="https://live.fanmingming.com/tv/FILM1 FAMILY.png" group-title="荷兰4K",FILM1 FAMILY
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548078&extension=ts&play_token=OoOxS4Xnie
-#EXTINF:-1 tvg-name="FILM1 DRAMA" tvg-logo="https://live.fanmingming.com/tv/FILM1 DRAMA.png" group-title="荷兰",FILM1 DRAMA
+#EXTINF:-1 tvg-name="FILM1 DRAMA" tvg-logo="https://live.fanmingming.com/tv/FILM1 DRAMA.png" group-title="荷兰4K",FILM1 DRAMA
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548079&extension=ts&play_token=o64utIhTA1
-#EXTINF:-1 tvg-name="MTV" tvg-logo="https://live.fanmingming.com/tv/MTV.png" group-title="荷兰",MTV
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://live.fanmingming.com/tv/MTV.png" group-title="荷兰4K",MTV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548027&extension=ts&play_token=0vUmAun9AJ
-#EXTINF:-1 tvg-name="E!" tvg-logo="https://live.fanmingming.com/tv/E!.png" group-title="荷兰",E!
+#EXTINF:-1 tvg-name="E!" tvg-logo="https://live.fanmingming.com/tv/E!.png" group-title="荷兰4K",E!
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548034&extension=ts&play_token=fIQPKI49QP
-#EXTINF:-1 tvg-name="STAR CHANNEL" tvg-logo="https://live.fanmingming.com/tv/STAR CHANNEL.png" group-title="荷兰",STAR CHANNEL
+#EXTINF:-1 tvg-name="STAR CHANNEL" tvg-logo="https://live.fanmingming.com/tv/STAR CHANNEL.png" group-title="荷兰4K",STAR CHANNEL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548056&extension=ts&play_token=etJUGRhDS2
-#EXTINF:-1 tvg-name="RTL LOUNGE" tvg-logo="https://live.fanmingming.com/tv/RTL LOUNGE.png" group-title="荷兰",RTL LOUNGE
+#EXTINF:-1 tvg-name="RTL LOUNGE" tvg-logo="https://live.fanmingming.com/tv/RTL LOUNGE.png" group-title="荷兰4K",RTL LOUNGE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548088&extension=ts&play_token=jw2BdhW4dc
-#EXTINF:-1 tvg-name="RTL CRIME" tvg-logo="https://live.fanmingming.com/tv/RTL CRIME.png" group-title="荷兰",RTL CRIME
+#EXTINF:-1 tvg-name="RTL CRIME" tvg-logo="https://live.fanmingming.com/tv/RTL CRIME.png" group-title="荷兰4K",RTL CRIME
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548089&extension=ts&play_token=yHn8Oc3WGz
-#EXTINF:-1 tvg-name="COMEDY CENTRAL" tvg-logo="https://live.fanmingming.com/tv/COMEDY CENTRAL.png" group-title="荷兰",COMEDY CENTRAL
+#EXTINF:-1 tvg-name="COMEDY CENTRAL" tvg-logo="https://live.fanmingming.com/tv/COMEDY CENTRAL.png" group-title="荷兰4K",COMEDY CENTRAL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548039&extension=ts&play_token=zMhGxWMQj7
-#EXTINF:-1 tvg-name="PARAMOUNT NETWORK" tvg-logo="https://live.fanmingming.com/tv/PARAMOUNT NETWORK.png" group-title="荷兰",PARAMOUNT NETWORK
+#EXTINF:-1 tvg-name="PARAMOUNT NETWORK" tvg-logo="https://live.fanmingming.com/tv/PARAMOUNT NETWORK.png" group-title="荷兰4K",PARAMOUNT NETWORK
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548004&extension=ts&play_token=zxtNDfID1B
-#EXTINF:-1 tvg-name="CURIOSITY CHANNEL" tvg-logo="https://live.fanmingming.com/tv/CURIOSITY CHANNEL.png" group-title="荷兰",CURIOSITY CHANNEL
+#EXTINF:-1 tvg-name="CURIOSITY CHANNEL" tvg-logo="https://live.fanmingming.com/tv/CURIOSITY CHANNEL.png" group-title="荷兰4K",CURIOSITY CHANNEL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547991&extension=ts&play_token=WH4lqiHi2S
-#EXTINF:-1 tvg-name="BBC NL" tvg-logo="https://live.fanmingming.com/tv/BBC NL.png" group-title="荷兰",BBC NL
+#EXTINF:-1 tvg-name="BBC NL" tvg-logo="https://live.fanmingming.com/tv/BBC NL.png" group-title="荷兰4K",BBC NL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548047&extension=ts&play_token=4zOrfnqM6t
-#EXTINF:-1 tvg-name="OUT TV" tvg-logo="https://live.fanmingming.com/tv/OUT TV.png" group-title="荷兰",OUT TV
+#EXTINF:-1 tvg-name="OUT TV" tvg-logo="https://live.fanmingming.com/tv/OUT TV.png" group-title="荷兰4K",OUT TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548007&extension=ts&play_token=fk5eGo19pd
-#EXTINF:-1 tvg-name="SHORTS TV" tvg-logo="https://live.fanmingming.com/tv/SHORTS TV.png" group-title="荷兰",SHORTS TV
+#EXTINF:-1 tvg-name="SHORTS TV" tvg-logo="https://live.fanmingming.com/tv/SHORTS TV.png" group-title="荷兰4K",SHORTS TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548006&extension=ts&play_token=c6Apc7WcUi
-#EXTINF:-1 tvg-name="MY ZEN" tvg-logo="https://live.fanmingming.com/tv/MY ZEN.png" group-title="荷兰",MY ZEN
+#EXTINF:-1 tvg-name="MY ZEN" tvg-logo="https://live.fanmingming.com/tv/MY ZEN.png" group-title="荷兰4K",MY ZEN
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548021&extension=ts&play_token=VeD99Nmgk6
-#EXTINF:-1 tvg-name="ZIGGO TV" tvg-logo="https://live.fanmingming.com/tv/ZIGGO TV.png" group-title="荷兰",ZIGGO TV
+#EXTINF:-1 tvg-name="ZIGGO TV" tvg-logo="https://live.fanmingming.com/tv/ZIGGO TV.png" group-title="荷兰4K",ZIGGO TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548070&extension=ts&play_token=EcboWqg3oT
-#EXTINF:-1 tvg-name="TOP40 TV" tvg-logo="https://live.fanmingming.com/tv/TOP40 TV.png" group-title="荷兰",TOP40 TV
+#EXTINF:-1 tvg-name="TOP40 TV" tvg-logo="https://live.fanmingming.com/tv/TOP40 TV.png" group-title="荷兰4K",TOP40 TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=1152813&extension=ts&play_token=Kuo31IAMc2
-#EXTINF:-1 tvg-name="MTV LIVE" tvg-logo="https://live.fanmingming.com/tv/MTV LIVE.png" group-title="荷兰",MTV LIVE
+#EXTINF:-1 tvg-name="MTV LIVE" tvg-logo="https://live.fanmingming.com/tv/MTV LIVE.png" group-title="荷兰4K",MTV LIVE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548025&extension=ts&play_token=5pIWfNjyMC
-#EXTINF:-1 tvg-name="MTV HITS" tvg-logo="https://live.fanmingming.com/tv/MTV HITS.png" group-title="荷兰",MTV HITS
+#EXTINF:-1 tvg-name="MTV HITS" tvg-logo="https://live.fanmingming.com/tv/MTV HITS.png" group-title="荷兰4K",MTV HITS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548023&extension=ts&play_token=N84i1c6dfL
-#EXTINF:-1 tvg-name="MTV 90'S" tvg-logo="https://live.fanmingming.com/tv/MTV 90'S.png" group-title="荷兰",MTV 90'S
+#EXTINF:-1 tvg-name="MTV 90'S" tvg-logo="https://live.fanmingming.com/tv/MTV 90'S.png" group-title="荷兰4K",MTV 90'S
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548024&extension=ts&play_token=smt1hzN48I
-#EXTINF:-1 tvg-name="SLAM" tvg-logo="https://live.fanmingming.com/tv/SLAM.png" group-title="荷兰",SLAM
+#EXTINF:-1 tvg-name="SLAM" tvg-logo="https://live.fanmingming.com/tv/SLAM.png" group-title="荷兰4K",SLAM
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548005&extension=ts&play_token=L1h54Si4Yq
-#EXTINF:-1 tvg-name="TV 538" tvg-logo="https://live.fanmingming.com/tv/TV 538.png" group-title="荷兰",TV 538
+#EXTINF:-1 tvg-name="TV 538" tvg-logo="https://live.fanmingming.com/tv/TV 538.png" group-title="荷兰4K",TV 538
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548000&extension=ts&play_token=jH21pY3aba
-#EXTINF:-1 tvg-name="XITE" tvg-logo="https://live.fanmingming.com/tv/XITE.png" group-title="荷兰",XITE
+#EXTINF:-1 tvg-name="XITE" tvg-logo="https://live.fanmingming.com/tv/XITE.png" group-title="荷兰4K",XITE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547993&extension=ts&play_token=hJQ2pqNmsq
-#EXTINF:-1 tvg-name="TV ORANJE" tvg-logo="https://live.fanmingming.com/tv/TV ORANJE.png" group-title="荷兰",TV ORANJE
+#EXTINF:-1 tvg-name="TV ORANJE" tvg-logo="https://live.fanmingming.com/tv/TV ORANJE.png" group-title="荷兰4K",TV ORANJE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547996&extension=ts&play_token=htu1BSiUvT
-#EXTINF:-1 tvg-name="100% NL TV" tvg-logo="https://live.fanmingming.com/tv/100% NL TV.png" group-title="荷兰",100% NL TV
+#EXTINF:-1 tvg-name="100% NL TV" tvg-logo="https://live.fanmingming.com/tv/100% NL TV.png" group-title="荷兰4K",100% NL TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548054&extension=ts&play_token=ayb5Cp39LL
-#EXTINF:-1 tvg-name="192 TV" tvg-logo="https://live.fanmingming.com/tv/192 TV.png" group-title="荷兰",192 TV
+#EXTINF:-1 tvg-name="192 TV" tvg-logo="https://live.fanmingming.com/tv/192 TV.png" group-title="荷兰4K",192 TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548053&extension=ts&play_token=DrYIHIy2a1
-#EXTINF:-1 tvg-name="ONS" tvg-logo="https://live.fanmingming.com/tv/ONS.png" group-title="荷兰",ONS
+#EXTINF:-1 tvg-name="ONS" tvg-logo="https://live.fanmingming.com/tv/ONS.png" group-title="荷兰4K",ONS
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548008&extension=ts&play_token=eSz6Cwwp3i
-#EXTINF:-1 tvg-name="DANCE TELEVISION" tvg-logo="https://live.fanmingming.com/tv/DANCE TELEVISION.png" group-title="荷兰",DANCE TELEVISION
+#EXTINF:-1 tvg-name="DANCE TELEVISION" tvg-logo="https://live.fanmingming.com/tv/DANCE TELEVISION.png" group-title="荷兰4K",DANCE TELEVISION
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548022&extension=ts&play_token=OyJkGLYB8s
-#EXTINF:-1 tvg-name="STINGRAY LITE TV" tvg-logo="https://live.fanmingming.com/tv/STINGRAY LITE TV.png" group-title="荷兰",STINGRAY LITE TV
+#EXTINF:-1 tvg-name="STINGRAY LITE TV" tvg-logo="https://live.fanmingming.com/tv/STINGRAY LITE TV.png" group-title="荷兰4K",STINGRAY LITE TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548002&extension=ts&play_token=oodjyCkd1y
-#EXTINF:-1 tvg-name="STINGRAY DJAZZ" tvg-logo="https://live.fanmingming.com/tv/STINGRAY DJAZZ.png" group-title="荷兰",STINGRAY DJAZZ
+#EXTINF:-1 tvg-name="STINGRAY DJAZZ" tvg-logo="https://live.fanmingming.com/tv/STINGRAY DJAZZ.png" group-title="荷兰4K",STINGRAY DJAZZ
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548003&extension=ts&play_token=0aiuHXbShN
-#EXTINF:-1 tvg-name="MEZZO" tvg-logo="https://live.fanmingming.com/tv/MEZZO.png" group-title="荷兰",MEZZO
+#EXTINF:-1 tvg-name="MEZZO" tvg-logo="https://live.fanmingming.com/tv/MEZZO.png" group-title="荷兰4K",MEZZO
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548028&extension=ts&play_token=9BDJRzEY7G
-#EXTINF:-1 tvg-name="NATIONAL GEOGRAPHIC CHANNEL" tvg-logo="https://live.fanmingming.com/tv/NATIONAL GEOGRAPHIC CHANNEL.png" group-title="荷兰",NATIONAL GEOGRAPHIC CHANNEL
+#EXTINF:-1 tvg-name="NATIONAL GEOGRAPHIC CHANNEL" tvg-logo="https://live.fanmingming.com/tv/NATIONAL GEOGRAPHIC CHANNEL.png" group-title="荷兰4K",NATIONAL GEOGRAPHIC CHANNEL
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548019&extension=ts&play_token=kScfs8R9Cn
-#EXTINF:-1 tvg-name="NAT GEO WILD" tvg-logo="https://live.fanmingming.com/tv/NAT GEO WILD.png" group-title="荷兰",NAT GEO WILD
+#EXTINF:-1 tvg-name="NAT GEO WILD" tvg-logo="https://live.fanmingming.com/tv/NAT GEO WILD.png" group-title="荷兰4K",NAT GEO WILD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548020&extension=ts&play_token=XnXhtWLV5c
-#EXTINF:-1 tvg-name="DISCOVERY" tvg-logo="https://live.fanmingming.com/tv/DISCOVERY.png" group-title="荷兰",DISCOVERY
+#EXTINF:-1 tvg-name="DISCOVERY" tvg-logo="https://live.fanmingming.com/tv/DISCOVERY.png" group-title="荷兰4K",DISCOVERY
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548037&extension=ts&play_token=RaoaJQd0ny
-#EXTINF:-1 tvg-name="DISCOVERY SCIENCE" tvg-logo="https://live.fanmingming.com/tv/DISCOVERY SCIENCE.png" group-title="荷兰",DISCOVERY SCIENCE
+#EXTINF:-1 tvg-name="DISCOVERY SCIENCE" tvg-logo="https://live.fanmingming.com/tv/DISCOVERY SCIENCE.png" group-title="荷兰4K",DISCOVERY SCIENCE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548036&extension=ts&play_token=F2sPgpBkIG
-#EXTINF:-1 tvg-name="ID" tvg-logo="https://live.fanmingming.com/tv/ID.png" group-title="荷兰",ID
+#EXTINF:-1 tvg-name="ID" tvg-logo="https://live.fanmingming.com/tv/ID.png" group-title="荷兰4K",ID
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548031&extension=ts&play_token=UhjdGF4P7i
-#EXTINF:-1 tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://live.fanmingming.com/tv/CRIME+ INVESTIGATION.png" group-title="荷兰",CRIME+ INVESTIGATION
+#EXTINF:-1 tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://live.fanmingming.com/tv/CRIME+ INVESTIGATION.png" group-title="荷兰4K",CRIME+ INVESTIGATION
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548041&extension=ts&play_token=m555J2SvLZ
-#EXTINF:-1 tvg-name="HISTORY" tvg-logo="https://live.fanmingming.com/tv/HISTORY.png" group-title="荷兰",HISTORY
+#EXTINF:-1 tvg-name="HISTORY" tvg-logo="https://live.fanmingming.com/tv/HISTORY.png" group-title="荷兰4K",HISTORY
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548032&extension=ts&play_token=FETZOErdHT
-#EXTINF:-1 tvg-name="ANIMAL PLANET" tvg-logo="https://live.fanmingming.com/tv/ANIMAL PLANET.png" group-title="荷兰",ANIMAL PLANET
+#EXTINF:-1 tvg-name="ANIMAL PLANET" tvg-logo="https://live.fanmingming.com/tv/ANIMAL PLANET.png" group-title="荷兰4K",ANIMAL PLANET
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548051&extension=ts&play_token=yfRRkQVfj5
-#EXTINF:-1 tvg-name="LOVE NATURE" tvg-logo="https://live.fanmingming.com/tv/LOVE NATURE.png" group-title="荷兰",LOVE NATURE
+#EXTINF:-1 tvg-name="LOVE NATURE" tvg-logo="https://live.fanmingming.com/tv/LOVE NATURE.png" group-title="荷兰4K",LOVE NATURE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548029&extension=ts&play_token=0zfD4hwx1A
-#EXTINF:-1 tvg-name="TLC" tvg-logo="https://live.fanmingming.com/tv/TLC.png" group-title="荷兰",TLC
+#EXTINF:-1 tvg-name="TLC" tvg-logo="https://live.fanmingming.com/tv/TLC.png" group-title="荷兰4K",TLC
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548001&extension=ts&play_token=kXKWbsYIPS
-#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://live.fanmingming.com/tv/HGTV.png" group-title="荷兰",HGTV
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://live.fanmingming.com/tv/HGTV.png" group-title="荷兰4K",HGTV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=724978&extension=ts&play_token=635cNQzKIr
-#EXTINF:-1 tvg-name="2ITCHEN" tvg-logo="https://live.fanmingming.com/tv/2ITCHEN.png" group-title="荷兰",2ITCHEN
+#EXTINF:-1 tvg-name="2ITCHEN" tvg-logo="https://live.fanmingming.com/tv/2ITCHEN.png" group-title="荷兰4K",2ITCHEN
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548052&extension=ts&play_token=xsSZ9nne4r
-#EXTINF:-1 tvg-name="NJAM!" tvg-logo="https://live.fanmingming.com/tv/NJAM!.png" group-title="荷兰",NJAM!
+#EXTINF:-1 tvg-name="NJAM!" tvg-logo="https://live.fanmingming.com/tv/NJAM!.png" group-title="荷兰4K",NJAM!
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547992&extension=ts&play_token=BjOpPiXigW
-#EXTINF:-1 tvg-name="FAMILY 7" tvg-logo="https://live.fanmingming.com/tv/FAMILY 7.png" group-title="荷兰",FAMILY 7
+#EXTINF:-1 tvg-name="FAMILY 7" tvg-logo="https://live.fanmingming.com/tv/FAMILY 7.png" group-title="荷兰4K",FAMILY 7
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548055&extension=ts&play_token=ZmFunADyaU
-#EXTINF:-1 tvg-name="FASHION TV" tvg-logo="https://live.fanmingming.com/tv/FASHION TV.png" group-title="荷兰",FASHION TV
+#EXTINF:-1 tvg-name="FASHION TV" tvg-logo="https://live.fanmingming.com/tv/FASHION TV.png" group-title="荷兰4K",FASHION TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548057&extension=ts&play_token=fjOj5tohd6
-#EXTINF:-1 tvg-name="ESPN 1" tvg-logo="https://live.fanmingming.com/tv/ESPN 1.png" group-title="荷兰",ESPN 1
+#EXTINF:-1 tvg-name="ESPN 1" tvg-logo="https://live.fanmingming.com/tv/ESPN 1.png" group-title="荷兰4K",ESPN 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548074&extension=ts&play_token=tX2WuHNRux
-#EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://live.fanmingming.com/tv/ESPN 2.png" group-title="荷兰",ESPN 2
+#EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://live.fanmingming.com/tv/ESPN 2.png" group-title="荷兰4K",ESPN 2
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548073&extension=ts&play_token=qlwmOdPwlZ
-#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://live.fanmingming.com/tv/ESPN 3.png" group-title="荷兰",ESPN 3
+#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://live.fanmingming.com/tv/ESPN 3.png" group-title="荷兰4K",ESPN 3
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548072&extension=ts&play_token=73yvXgGXYc
-#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://live.fanmingming.com/tv/ESPN 4.png" group-title="荷兰",ESPN 4
+#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://live.fanmingming.com/tv/ESPN 4.png" group-title="荷兰4K",ESPN 4
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548071&extension=ts&play_token=vc2QSVxDIK
-#EXTINF:-1 tvg-name="ZIGGO SPORT" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT.png" group-title="荷兰",ZIGGO SPORT
+#EXTINF:-1 tvg-name="ZIGGO SPORT" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT.png" group-title="荷兰4K",ZIGGO SPORT
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548065&extension=ts&play_token=3wdFoIKgHi
-#EXTINF:-1 tvg-name="ZIGGO SPORT 1" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 1.png" group-title="荷兰",ZIGGO SPORT 1
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 1.png" group-title="荷兰4K",ZIGGO SPORT 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548066&extension=ts&play_token=PseZcixk2I
-#EXTINF:-1 tvg-name="ZIGGO SPORT 2" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 2.png" group-title="荷兰",ZIGGO SPORT 2
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 2.png" group-title="荷兰4K",ZIGGO SPORT 2
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548062&extension=ts&play_token=pCf8T4L4UW
-#EXTINF:-1 tvg-name="ZIGGO SPORT 3" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 3.png" group-title="荷兰",ZIGGO SPORT 3
+#EXTINF:-1 tvg-name="ZIGGO SPORT 3" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 3.png" group-title="荷兰4K",ZIGGO SPORT 3
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548068&extension=ts&play_token=fS3kCQRhlf
-#EXTINF:-1 tvg-name="ZIGGO SPORT 4" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 4.png" group-title="荷兰",ZIGGO SPORT 4
+#EXTINF:-1 tvg-name="ZIGGO SPORT 4" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 4.png" group-title="荷兰4K",ZIGGO SPORT 4
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548067&extension=ts&play_token=krWkgsyVbV
-#EXTINF:-1 tvg-name="ZIGGO SPORT 5" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 5.png" group-title="荷兰",ZIGGO SPORT 5
+#EXTINF:-1 tvg-name="ZIGGO SPORT 5" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 5.png" group-title="荷兰4K",ZIGGO SPORT 5
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548069&extension=ts&play_token=rt9De6Ub4Q
-#EXTINF:-1 tvg-name="ZIGGO SPORT 6" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 6.png" group-title="荷兰",ZIGGO SPORT 6
+#EXTINF:-1 tvg-name="ZIGGO SPORT 6" tvg-logo="https://live.fanmingming.com/tv/ZIGGO SPORT 6.png" group-title="荷兰4K",ZIGGO SPORT 6
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548063&extension=ts&play_token=4L9MVfjXY1
-#EXTINF:-1 tvg-name="EUROSPORT 1" tvg-logo="https://live.fanmingming.com/tv/EUROSPORT 1.png" group-title="荷兰",EUROSPORT 1
+#EXTINF:-1 tvg-name="EUROSPORT 1" tvg-logo="https://live.fanmingming.com/tv/EUROSPORT 1.png" group-title="荷兰4K",EUROSPORT 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548060&extension=ts&play_token=0SjD8zcd0c
-#EXTINF:-1 tvg-name="EUROSPORT 2" tvg-logo="https://live.fanmingming.com/tv/EUROSPORT 2.png" group-title="荷兰",EUROSPORT 2
+#EXTINF:-1 tvg-name="EUROSPORT 2" tvg-logo="https://live.fanmingming.com/tv/EUROSPORT 2.png" group-title="荷兰4K",EUROSPORT 2
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548058&extension=ts&play_token=Gx7yRf0SVd
-#EXTINF:-1 tvg-name="AT5" tvg-logo="https://live.fanmingming.com/tv/AT5.png" group-title="荷兰",AT5
+#EXTINF:-1 tvg-name="AT5" tvg-logo="https://live.fanmingming.com/tv/AT5.png" group-title="荷兰4K",AT5
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548050&extension=ts&play_token=jFCxsLg6VX
-#EXTINF:-1 tvg-name="TWEE TV" tvg-logo="https://live.fanmingming.com/tv/TWEE TV.png" group-title="荷兰",TWEE TV
+#EXTINF:-1 tvg-name="TWEE TV" tvg-logo="https://live.fanmingming.com/tv/TWEE TV.png" group-title="荷兰4K",TWEE TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=1152821&extension=ts&play_token=iy4WzSfFfI
-#EXTINF:-1 tvg-name="RTV UTRECHT" tvg-logo="https://live.fanmingming.com/tv/RTV UTRECHT.png" group-title="荷兰",RTV UTRECHT
+#EXTINF:-1 tvg-name="RTV UTRECHT" tvg-logo="https://live.fanmingming.com/tv/RTV UTRECHT.png" group-title="荷兰4K",RTV UTRECHT
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548084&extension=ts&play_token=xKJ50g071u
-#EXTINF:-1 tvg-name="L1 TV" tvg-logo="https://live.fanmingming.com/tv/L1 TV.png" group-title="荷兰",L1 TV
+#EXTINF:-1 tvg-name="L1 TV" tvg-logo="https://live.fanmingming.com/tv/L1 TV.png" group-title="荷兰4K",L1 TV
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548030&extension=ts&play_token=YyXS6qwOgZ
-#EXTINF:-1 tvg-name="TV NOORD" tvg-logo="https://live.fanmingming.com/tv/TV NOORD.png" group-title="荷兰",TV NOORD
+#EXTINF:-1 tvg-name="TV NOORD" tvg-logo="https://live.fanmingming.com/tv/TV NOORD.png" group-title="荷兰4K",TV NOORD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547998&extension=ts&play_token=zsVhX0nFt3
-#EXTINF:-1 tvg-name="TV RIJNMOND" tvg-logo="https://live.fanmingming.com/tv/TV RIJNMOND.png" group-title="荷兰",TV RIJNMOND
+#EXTINF:-1 tvg-name="TV RIJNMOND" tvg-logo="https://live.fanmingming.com/tv/TV RIJNMOND.png" group-title="荷兰4K",TV RIJNMOND
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547995&extension=ts&play_token=QbMmGZzaV5
-#EXTINF:-1 tvg-name="TV GELDERLAND" tvg-logo="https://live.fanmingming.com/tv/TV GELDERLAND.png" group-title="荷兰",TV GELDERLAND
+#EXTINF:-1 tvg-name="TV GELDERLAND" tvg-logo="https://live.fanmingming.com/tv/TV GELDERLAND.png" group-title="荷兰4K",TV GELDERLAND
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547999&extension=ts&play_token=1mYESbUYP3
-#EXTINF:-1 tvg-name="TV OOST" tvg-logo="https://live.fanmingming.com/tv/TV OOST.png" group-title="荷兰",TV OOST
+#EXTINF:-1 tvg-name="TV OOST" tvg-logo="https://live.fanmingming.com/tv/TV OOST.png" group-title="荷兰4K",TV OOST
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547997&extension=ts&play_token=u4mZZHBpaJ
-#EXTINF:-1 tvg-name="RTV DRENTHE" tvg-logo="https://live.fanmingming.com/tv/RTV DRENTHE.png" group-title="荷兰",RTV DRENTHE
+#EXTINF:-1 tvg-name="RTV DRENTHE" tvg-logo="https://live.fanmingming.com/tv/RTV DRENTHE.png" group-title="荷兰4K",RTV DRENTHE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547994&extension=ts&play_token=SzB8kblnVF
-#EXTINF:-1 tvg-name="OMROEP BRABANT" tvg-logo="https://live.fanmingming.com/tv/OMROEP BRABANT.png" group-title="荷兰",OMROEP BRABANT
+#EXTINF:-1 tvg-name="OMROEP BRABANT" tvg-logo="https://live.fanmingming.com/tv/OMROEP BRABANT.png" group-title="荷兰4K",OMROEP BRABANT
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548010&extension=ts&play_token=f5sAuLOhxH
-#EXTINF:-1 tvg-name="OMROEP ZEELAND" tvg-logo="https://live.fanmingming.com/tv/OMROEP ZEELAND.png" group-title="荷兰",OMROEP ZEELAND
+#EXTINF:-1 tvg-name="OMROEP ZEELAND" tvg-logo="https://live.fanmingming.com/tv/OMROEP ZEELAND.png" group-title="荷兰4K",OMROEP ZEELAND
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548009&extension=ts&play_token=FwrtLEJzas
-#EXTINF:-1 tvg-name="OMROP FRYSLAN" tvg-logo="https://live.fanmingming.com/tv/OMROP FRYSLAN.png" group-title="荷兰",OMROP FRYSLAN
+#EXTINF:-1 tvg-name="OMROP FRYSLAN" tvg-logo="https://live.fanmingming.com/tv/OMROP FRYSLAN.png" group-title="荷兰4K",OMROP FRYSLAN
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=547990&extension=ts&play_token=NYIE7srzQK
-#EXTINF:-1 tvg-name="RTV 7" tvg-logo="https://live.fanmingming.com/tv/RTV 7.png" group-title="荷兰",RTV 7
+#EXTINF:-1 tvg-name="RTV 7" tvg-logo="https://live.fanmingming.com/tv/RTV 7.png" group-title="荷兰4K",RTV 7
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=548085&extension=ts&play_token=MhJsr5SIVl
 #EXTINF:-1 tvg-name="NPO 1" tvg-logo="https://live.fanmingming.com/tv/NPO 1.png" group-title="荷兰50FPS",NPO 1
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=933084&extension=ts&play_token=mvBowLjo6F
