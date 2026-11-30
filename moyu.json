@@ -20,6 +20,12 @@
                     "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
                 }
             }
+    },   
+    {
+            "key": "FishConfig",
+            "name": "🍼┆设置┆中心",
+            "type": 3,
+            "api": "csp_FishConfig"
     },
     {
 			"key": "网盘配置",
