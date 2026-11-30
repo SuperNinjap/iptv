@@ -1,38 +1,72 @@
 {
-  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/06f4e557-b688-4920-86c3-6f1475e9a7c2.png;md5;e76d6f0107817970b9f57d7d29129efe",
+  "spider": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
     {
-      "name": "🔥豆瓣┃推荐",
-      "key": "Douban",
-      "type": 3,
-      "api": "csp_DoubanAmns",
-      "indexs": 1,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": "Douban"
-    },
+            "key": "Douban",
+            "name": "🌕️┆片单┆精选",
+            "type": 3,
+            "api": "csp_PianDan",
+            "searchable": 1,
+            "indexs": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "home": {
+                    "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
+                    "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
+                }
+            }
+    },     
     {
-      "name": "⭐瓜子┃秒播",
-      "key": "Guazi",
+            "key": "CZ",
+            "name": "🏭┆厂长┆影视",
+            "type": 3,
+            "api": "csp_CZ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": {
+                "cookie": "",
+                "username": "",
+                "password": "",
+                "site": [
+                    "https://www.4kcz.com",
+                    "https://www.cz4k.com",
+                    "https://cz01.tv",
+                    "https://cz01.vip",
+                    "https://www.czzy.site",
+                    "https://czzy.top"
+                ]
+            }
+    },        
+    {
+            "key": "Guazi",
+            "name": "🍉┆瓜子┆影视",
+            "type": 3,
+            "api": "csp_Guazi",
+            "searchable": 1
+    },    
+    {
+      "key": "httv",
+      "name": "🦋 河豚┃影视",
       "type": 3,
-      "api": "csp_GuaziAmns",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HT.py",
+      "ext": "",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "ext": "Guazi"
+      "category": "综合"
     },       
     {
-      "name": "🔗厂长┃2K",
-      "key": "Czzy",
+      "key": "ddtv",
+      "name": "🦋 多多┃影视",
       "type": 3,
-      "api": "csp_CzzyAmns",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/DD.py",
+      "ext": "",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "ext": "Czzy"
-    },      
+      "category": "综合"
+    },          
     {
       "key": "wctv",
       "name": "🦋文才┃影视",
@@ -45,7 +79,7 @@
     },      
     {
       "key": "txtv",
-      "name": "🦋疼训┃影视",
+      "name": "🦋藤迅┃影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/TX.py",
       "ext": "",
@@ -53,37 +87,6 @@
       "quickSearch": 1,
       "category": "综合"
     },              
-    {
-      "key": "gltv",
-      "name": "🦋 咕噜┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/GL.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },          
-    {
-      "key": "fltv",
-      "name": "🦋 飞流┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/FL.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },       
-    {
-            "key": "fyyy",
-            "name": "🦋 枫叶┃影院",
-            "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/FY.py",
-            "changeable": 0,
-            "ext": "",
-            "searchable": 1,
-            "quickSearch": 1,
-            "category": "综合"
-    },         
     {
       "key": "jztv",
       "name": "🦋 橘汁┃影视",
@@ -115,26 +118,6 @@
             "category": "综合"
     },    
     {
-      "key": "片帝tv",
-      "name": "🦋片帝┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/PD.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },        
-    {
-      "key": "影探tv",
-      "name": "🦋影探┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/YT.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },                   
-    {
       "key": "xigua",
       "name": "🍉西瓜┃采集",
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod/from/xiguam3u8/at/xml/",
@@ -159,16 +142,6 @@
       "category": "综合"
     },          
     {
-            "key": "hongguo",
-            "name": "🍅 红果┃短剧",
-            "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HG.py",
-            "ext": "",
-            "category": "综合",
-            "searchable": 1,
-            "quickSearch": 1
-    },   
-    {
       "key": "hstv",
       "name": "🦋 华数┃影视",
       "type": 3,
@@ -177,16 +150,18 @@
       "searchable": 1,
       "quickSearch": 1,
       "category": "综合"
-    },        
+    },    
     {
-      "name": "🛴推送┃播放",
-      "key": "push_agent",
-      "type": 3,
-      "api": "csp_PushAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    }
+            "key": "push_agent",
+            "name": "💌┆推送┆接收",
+            "type": 3,
+            "api": "csp_Push",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
+            "timeout": 60
+    }   
+
   ],
   "lives": [
 			{
