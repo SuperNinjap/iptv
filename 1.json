@@ -116,21 +116,17 @@
       "searchable": 1,
       "quickSearch": 1,
       "category": "综合"
-    },                   
+    },      
     {
-      "key": "xigua",
-      "name": "🍉️┆西瓜┆采集",
-      "api": "https://caiji.xgzyapi.com/api.php/provide/vod/from/xiguam3u8/at/xml/",
+      "key": "cjhj",
+      "name": "🦋️┆采集┆合集",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/CJ.py",
+      "ext": "",
       "searchable": 1,
-      "quickSearch": 1
-    },       
-    {
-      "key": "zuida",
-      "name": "🏍️┆最大┆采集",      
-      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1
-    },              
+      "quickSearch": 1,
+      "category": "综合"
+    },                    
     {
       "key": "kanjuai",
       "name": "💽️┆看剧┆AI",
