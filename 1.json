@@ -46,10 +46,10 @@
             "type": 3,
             "api": "csp_Guazi",
             "searchable": 1
-    },    
+    },
     {
       "key": "httv",
-      "name": "🦋 河豚┃影视",
+      "name": "🦋 ️┆河豚┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HT.py",
       "ext": "",
@@ -59,37 +59,17 @@
     },       
     {
       "key": "ddtv",
-      "name": "🦋 多多┃影视",
+      "name": "🦋 ️┆多多┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/DD.py",
       "ext": "",
       "searchable": 1,
       "quickSearch": 1,
       "category": "综合"
-    },          
-    {
-      "key": "wctv",
-      "name": "🦋文才┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/WC.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },      
-    {
-      "key": "txtv",
-      "name": "🦋藤迅┃影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/TX.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },              
+    },            
     {
       "key": "jztv",
-      "name": "🦋 橘汁┃影视",
+      "name": "🦋 ️┆橘汁┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/JZ.py",
       "ext": "",
@@ -99,7 +79,7 @@
     },          
     {
       "key": "jptv",
-      "name": "🦋 荐片┃影视",
+      "name": "🦋 ️┆荐片┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/JP.py",
       "ext": "",
@@ -109,7 +89,7 @@
     },          
     {
             "key": "qlys",
-            "name": "🦋 麒麟┃影视",
+            "name": "🦋 ️┆麒麟┆影视",
             "type": 3,
             "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/QL.py",
             "ext": "",
@@ -118,32 +98,52 @@
             "category": "综合"
     },    
     {
+      "key": "wctv",
+      "name": "🦋️┆文才┆影视",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/WC.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "category": "综合"
+    },      
+    {
+      "key": "txtv",
+      "name": "🦋️┆藤迅┆影视",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/TX.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "category": "综合"
+    },                   
+    {
       "key": "xigua",
-      "name": "🍉西瓜┃采集",
+      "name": "🍉️┆西瓜┆采集",
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod/from/xiguam3u8/at/xml/",
       "searchable": 1,
       "quickSearch": 1
     },       
     {
       "key": "zuida",
-      "name": "🏍最大┃采集",      
+      "name": "🏍️┆最大┆采集",      
       "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xml/",
       "searchable": 1,
       "quickSearch": 1
     },              
     {
       "key": "kanjuai",
-      "name": "💽看剧┃AI",
+      "name": "💽️┆看剧┆AI",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/KJ.py",
       "ext": "",
       "searchable": 1,
       "quickSearch": 1,
       "category": "综合"
-    },          
+    },         
     {
       "key": "hstv",
-      "name": "🦋 华数┃影视",
+      "name": "🦋 ️┆华数┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HS.py",
       "ext": "",

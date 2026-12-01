@@ -29,7 +29,7 @@
     },
     {
 			"key": "网盘配置",
-			"name": "🔨️网盘┃配置",
+			"name": "🔨️┆网盘┆配置",
 			"type": 3,
 			"api": "csp_Config",
 			"searchable": 0,
@@ -54,7 +54,7 @@
     },
     {
 			"key":"Youtube",
-			"name":"👾️油管┃视频",
+			"name":"👾️┆油管┆精选",
 			"type":3,
 			"api": "csp_Youtube",
 			"searchable": 1,
@@ -93,7 +93,7 @@
     },
     {   
 		    "key":"AlistShare",
-		    "name":"💗网盘┃合集",
+		    "name":"💗️┆网盘┆合集",
 		    "type":3,
 		    "api":"csp_AlistShare",
 		    "searchable":1,
@@ -139,7 +139,7 @@
     },
     {
       "key": "httv",
-      "name": "🦋 河豚┃影视",
+      "name": "🦋 ️┆河豚┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HT.py",
       "ext": "",
@@ -149,7 +149,7 @@
     },       
     {
       "key": "ddtv",
-      "name": "🦋 多多┃影视",
+      "name": "🦋 ️┆多多┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/DD.py",
       "ext": "",
@@ -159,7 +159,7 @@
     },            
     {
       "key": "jztv",
-      "name": "🦋 橘汁┃影视",
+      "name": "🦋 ️┆橘汁┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/JZ.py",
       "ext": "",
@@ -169,7 +169,7 @@
     },          
     {
       "key": "jptv",
-      "name": "🦋 荐片┃影视",
+      "name": "🦋 ️┆荐片┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/JP.py",
       "ext": "",
@@ -179,7 +179,7 @@
     },          
     {
             "key": "qlys",
-            "name": "🦋 麒麟┃影视",
+            "name": "🦋 ️┆麒麟┆影视",
             "type": 3,
             "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/QL.py",
             "ext": "",
@@ -189,7 +189,7 @@
     },    
     {
       "key": "wctv",
-      "name": "🦋文才┃影视",
+      "name": "🦋️┆文才┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/WC.py",
       "ext": "",
@@ -199,7 +199,7 @@
     },      
     {
       "key": "txtv",
-      "name": "🦋藤讯┃影视",
+      "name": "🦋️┆藤迅┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/TX.py",
       "ext": "",
@@ -209,21 +209,21 @@
     },                   
     {
       "key": "xigua",
-      "name": "🍉西瓜┃采集",
+      "name": "🍉️┆西瓜┆采集",
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod/from/xiguam3u8/at/xml/",
       "searchable": 1,
       "quickSearch": 1
     },       
     {
       "key": "zuida",
-      "name": "🏍最大┃采集",      
+      "name": "🏍️┆最大┆采集",      
       "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xml/",
       "searchable": 1,
       "quickSearch": 1
     },              
     {
       "key": "kanjuai",
-      "name": "💽看剧┃AI",
+      "name": "💽️┆看剧┆AI",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/KJ.py",
       "ext": "",
@@ -233,7 +233,7 @@
     },         
     {
       "key": "hstv",
-      "name": "🦋 华数┃影视",
+      "name": "🦋 ️┆华数┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/HS.py",
       "ext": "",
@@ -242,7 +242,7 @@
       "category": "综合"
     },    
     {
-            "name": "🛡️鉴师┃原生",
+            "name": "🛡️┆鉴师┆原生",
             "key": "ZakaJavrate",
             "type": 3,
             "jar": "http://127.0.0.1:9978/file/TVData/zakatv.jar",
@@ -253,7 +253,7 @@
     },     
     {
    "key": "zakav01",
-   "name": "👸艾薇┃零壹",
+   "name": "👸️┆艾薇┆零壹",
    "type": 3,
    "api": "csp_ZakaAv01Amns",
    "jar": "http://127.0.0.1:9978/file/TVData/zakatv.jar",
@@ -263,7 +263,7 @@
     }, 
     {
       "key": "missav",
-      "name": "🦋 蜜视┃影视",
+      "name": "🦋 ️┆蜜视┆影视",
       "type": 3,
       "api": "http://127.0.0.1:9978/file/TVData/py/MVJP.py",
       "ext": "",
@@ -273,7 +273,7 @@
     },          
     {
       "key": "91tv",
-      "name": "🦋玖壹┃短剧",
+      "name": "🦋️┆玖壹┆短剧",
       "type": 3,
       "api": "http://127.0.0.1:9978/file/TVData/py/91.py",
       "ext": "",
@@ -283,7 +283,7 @@
     },       
     {
       "key": "234tv",
-      "name": "🦋234┃影视",
+      "name": "🦋️┆234┆影视",
       "type": 3,
       "api": "http://127.0.0.1:9978/file/TVData/py/234.py",
       "ext": "",
@@ -293,7 +293,7 @@
     },        
     {
       "key": "hdrtv",
-      "name": "🦋hdr┃影视",
+      "name": "🦋️┆HDR┆影视",
       "type": 3,
       "api": "http://127.0.0.1:9978/file/TVData/py/HDRip.py",
       "ext": "",
@@ -303,7 +303,7 @@
     },           
     {
             "key": "测试tv",
-            "name": "测试┃影视",
+            "name": "🔬️┆测试┆影视",
             "type": 3,
             "api": "http://127.0.0.1:9978/file/TVData/py/1.py",
             "style": {
