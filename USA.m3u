@@ -149,6 +149,122 @@ https://ri.shinori.my.id/pxx.php?shk_cid=cs16
 https://ri.shinori.my.id/pxx.php?shk_cid=cs15
 #EXTINF:-1 tvg-id="TBS新闻" tvg-name="TBS新闻" tvg-logo="https://11.112114.xyz/logo/TBS新闻.png" group-title="日本综合",TBS新闻
 https://ri.shinori.my.id/pxx.php?shk_cid=cs11
+#EXTINF:-1 tvg-id="KBS世界" tvg-name="KBS世界" tvg-logo="https://11.112114.xyz/logo/KBS世界.png" group-title="韩国综合",KBS世界
+http://koreatv.dothome.co.kr/kbsworld.php
+#EXTINF:-1 tvg-id="KBS故事" tvg-name="KBS故事" tvg-logo="https://11.112114.xyz/logo/KBS故事.png" group-title="韩国综合",KBS故事
+http://koreatv.dothome.co.kr/kbsstory.php
+#EXTINF:-1 tvg-id="KBS生活" tvg-name="KBS生活" tvg-logo="https://11.112114.xyz/logo/KBS生活.png" group-title="韩国综合",KBS生活
+http://koreatv.dothome.co.kr/kbslife.php
+#EXTINF:-1 tvg-id="KBS新闻" tvg-name="KBS新闻" tvg-logo="https://11.112114.xyz/logo/KBS新闻.png" group-title="韩国综合",KBS新闻
+http://koreatv.dothome.co.kr/kbsnews.php
+#EXTINF:-1 tvg-id="KBS儿童" tvg-name="KBS儿童" tvg-logo="https://11.112114.xyz/logo/KBS儿童.png" group-title="韩国综合",KBS儿童
+http://koreatv.dothome.co.kr/kbskids.php
+#EXTINF:-1 tvg-id="美味家伙们" tvg-name="美味家伙们" tvg-logo="https://11.112114.xyz/logo/美味家伙们.png" group-title="韩国综合",美味家伙们
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_235_DCEF4BAE.m3u8
+#EXTINF:-1 tvg-id="我是自然人" tvg-name="我是自然人" tvg-logo="https://11.112114.xyz/logo/我是自然人.png" group-title="韩国综合",我是自然人
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_262_03C4258B.m3u8
+#EXTINF:-1 tvg-id="都市渔夫" tvg-name="都市渔夫" tvg-logo="https://11.112114.xyz/logo/都市渔夫.png" group-title="韩国综合",都市渔夫
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_261_3638405F.m3u8
+#EXTINF:-1 tvg-id="KBS" tvg-name="KBS" tvg-logo="https://11.112114.xyz/logo/KBS.png" group-title="韩国综合",KBS
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+#EXTINF:-1 tvg-id="KBS2" tvg-name="KBS2" tvg-logo="https://11.112114.xyz/logo/KBS2.png" group-title="韩国综合",KBS2
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+#EXTINF:-1 tvg-id="SBS" tvg-name="SBS" tvg-logo="https://11.112114.xyz/logo/SBS.png" group-title="韩国综合",SBS
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+#EXTINF:-1 tvg-id="MBC" tvg-name="MBC" tvg-logo="https://11.112114.xyz/logo/MBC.png" group-title="韩国综合",MBC
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+#EXTINF:-1 tvg-id="JTBC" tvg-name="JTBC" tvg-logo="https://11.112114.xyz/logo/JTBC.png" group-title="韩国综合",JTBC
+http://218.98.50.141:8088/live/JTBC.m3u8
+#EXTINF:-1 tvg-id="TV朝鲜" tvg-name="TV朝鲜" tvg-logo="https://11.112114.xyz/logo/TV朝鲜.png" group-title="韩国综合",TV朝鲜
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvchosun
+#EXTINF:-1 tvg-id="MBN" tvg-name="MBN" tvg-logo="https://11.112114.xyz/logo/MBN.png" group-title="韩国综合",MBN
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbn
+#EXTINF:-1 tvg-id="tvN" tvg-name="tvN" tvg-logo="https://11.112114.xyz/logo/tvN.png" group-title="韩国综合",tvN
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn
+#EXTINF:-1 tvg-id="频道A" tvg-name="频道A" tvg-logo="https://11.112114.xyz/logo/频道A.png" group-title="韩国综合",频道A
+http://43.164.132.11/kakaotv/get_channel.php?channel=channela
+#EXTINF:-1 tvg-id="YTN" tvg-name="YTN" tvg-logo="https://11.112114.xyz/logo/YTN.png" group-title="韩国综合",YTN
+http://43.164.132.11/kakaotv/get_channel.php?channel=ytn
+#EXTINF:-1 tvg-id="OCN" tvg-name="OCN" tvg-logo="https://11.112114.xyz/logo/OCN.png" group-title="韩国综合",OCN
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn
+#EXTINF:-1 tvg-id="EBS1" tvg-name="EBS1" tvg-logo="https://11.112114.xyz/logo/EBS1.png" group-title="韩国综合",EBS1
+http://43.164.132.11/kakaotv/get_channel.php?channel=ebs1
+#EXTINF:-1 tvg-id="KBS N体育" tvg-name="KBS N体育" tvg-logo="https://11.112114.xyz/logo/KBS N体育.png" group-title="韩国综合",KBS N体育
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs_n_sports
+#EXTINF:-1 tvg-id="MBC体育" tvg-name="MBC体育" tvg-logo="https://11.112114.xyz/logo/MBC体育.png" group-title="韩国综合",MBC体育
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_sports
+#EXTINF:-1 tvg-id="MBC ON" tvg-name="MBC ON" tvg-logo="https://11.112114.xyz/logo/MBC ON.png" group-title="韩国综合",MBC ON
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_on
+#EXTINF:-1 tvg-id="SBS体育" tvg-name="SBS体育" tvg-logo="https://11.112114.xyz/logo/SBS体育.png" group-title="韩国综合",SBS体育
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_sports
+#EXTINF:-1 tvg-id="SBS高尔夫" tvg-name="SBS高尔夫" tvg-logo="https://11.112114.xyz/logo/SBS高尔夫.png" group-title="韩国综合",SBS高尔夫
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_golf
+#EXTINF:-1 tvg-id="J高尔夫" tvg-name="J高尔夫" tvg-logo="https://11.112114.xyz/logo/J高尔夫.png" group-title="韩国综合",J高尔夫
+http://43.164.132.11/kakaotv/get_channel.php?channel=j_golf
+#EXTINF:-1 tvg-id="SPOTV" tvg-name="SPOTV" tvg-logo="https://11.112114.xyz/logo/SPOTV.png" group-title="韩国综合",SPOTV
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv
+#EXTINF:-1 tvg-id="SPOTV 2" tvg-name="SPOTV 2" tvg-logo="https://11.112114.xyz/logo/SPOTV 2.png" group-title="韩国综合",SPOTV 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv2
+#EXTINF:-1 tvg-id="ENA" tvg-name="ENA" tvg-logo="https://11.112114.xyz/logo/ENA.png" group-title="韩国综合",ENA
+http://43.164.132.11/kakaotv/get_channel.php?channel=ena
+#EXTINF:-1 tvg-id="iHQ" tvg-name="iHQ" tvg-logo="https://11.112114.xyz/logo/iHQ.png" group-title="韩国综合",iHQ
+http://43.164.132.11/kakaotv/get_channel.php?channel=ihq
+#EXTINF:-1 tvg-id="tvN体育" tvg-name="tvN体育" tvg-logo="https://11.112114.xyz/logo/tvN体育.png" group-title="韩国综合",tvN体育
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_sports
+#EXTINF:-1 tvg-id="Sky体育" tvg-name="Sky体育" tvg-logo="https://11.112114.xyz/logo/Sky体育.png" group-title="韩国综合",Sky体育
+http://43.164.132.11/kakaotv/get_channel.php?channel=sky_sports
+#EXTINF:-1 tvg-id="tvN综艺" tvg-name="tvN综艺" tvg-logo="https://11.112114.xyz/logo/tvN综艺.png" group-title="韩国综合",tvN综艺
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_show
+#EXTINF:-1 tvg-id="OCN电影2" tvg-name="OCN电影2" tvg-logo="https://11.112114.xyz/logo/OCN电影2.png" group-title="韩国综合",OCN电影2
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies2
+#EXTINF:-1 tvg-id="OCN电影" tvg-name="OCN电影" tvg-logo="https://11.112114.xyz/logo/OCN电影.png" group-title="韩国综合",OCN电影
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies
+#EXTINF:-1 tvg-id="中华TV" tvg-name="中华TV" tvg-logo="https://11.112114.xyz/logo/中华TV.png" group-title="韩国综合",中华TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=chunghwa_tv
+#EXTINF:-1 tvg-id="钓鱼TV" tvg-name="钓鱼TV" tvg-logo="https://11.112114.xyz/logo/钓鱼TV.png" group-title="韩国综合",钓鱼TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=fishing_tv
+#EXTINF:-1 tvg-id="Channel E" tvg-name="Channel E" tvg-logo="https://11.112114.xyz/logo/Channel E.png" group-title="韩国综合",Channel E
+http://43.164.132.11/kakaotv/get_channel.php?channel=channel_e
+#EXTINF:-1 tvg-id="围棋TV" tvg-name="围棋TV" tvg-logo="https://11.112114.xyz/logo/围棋TV.png" group-title="韩国综合",围棋TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=baduk_tv
+#EXTINF:-1 tvg-id="台球TV" tvg-name="台球TV" tvg-logo="https://11.112114.xyz/logo/台球TV.png" group-title="韩国综合",台球TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=billiards_tv
+#EXTINF:-1 tvg-id="现代家庭购物" tvg-name="现代家庭购物" tvg-logo="https://11.112114.xyz/logo/现代家庭购物.png" group-title="韩国综合",现代家庭购物
+http://43.164.132.11/kakaotv/get_channel.php?channel=hyundai_homeshopping
+#EXTINF:-1 tvg-id="Spotv高尔夫与健康" tvg-name="Spotv高尔夫与健康" tvg-logo="https://11.112114.xyz/logo/Spotv高尔夫与健康.png" group-title="韩国综合",Spotv高尔夫与健康
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_golf_health
+#EXTINF:-1 tvg-id="JTBC 3" tvg-name="JTBC 3" tvg-logo="https://11.112114.xyz/logo/JTBC 3.png" group-title="韩国综合",JTBC 3
+http://43.164.132.11/kakaotv/get_channel.php?channel=jtbc3
+#EXTINF:-1 tvg-id="EBS 2" tvg-name="EBS 2" tvg-logo="https://11.112114.xyz/logo/EBS 2.png" group-title="韩国综合",EBS 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=ebs2
+#EXTINF:-1 tvg-id="Pororo TV" tvg-name="Pororo TV" tvg-logo="https://11.112114.xyz/logo/Pororo TV.png" group-title="韩国综合",Pororo TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=pororo_tv
+#EXTINF:-1 tvg-id="Tooniverse" tvg-name="Tooniverse" tvg-logo="https://11.112114.xyz/logo/Tooniverse.png" group-title="韩国综合",Tooniverse
+http://43.164.132.11/kakaotv/get_channel.php?channel=tooniverse
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="https://11.112114.xyz/logo/CNN.png" group-title="韩国综合",CNN
+http://43.164.132.11/kakaotv/get_channel.php?channel=cnn
+#EXTINF:-1 tvg-id="BBC" tvg-name="BBC" tvg-logo="https://11.112114.xyz/logo/BBC.png" group-title="韩国综合",BBC
+http://43.164.132.11/kakaotv/get_channel.php?channel=bbc
+#EXTINF:-1 tvg-id="Brain TV" tvg-name="Brain TV" tvg-logo="https://11.112114.xyz/logo/Brain TV.png" group-title="韩国综合",Brain TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=brain_tv
+#EXTINF:-1 tvg-id="国家地理野生" tvg-name="国家地理野生" tvg-logo="https://11.112114.xyz/logo/国家地理野生.png" group-title="韩国综合",国家地理野生
+http://43.164.132.11/kakaotv/get_channel.php?channel=nat_geo_wild
+#EXTINF:-1 tvg-id="历史频道" tvg-name="历史频道" tvg-logo="https://11.112114.xyz/logo/历史频道.png" group-title="韩国综合",历史频道
+http://43.164.132.11/kakaotv/get_channel.php?channel=history
+#EXTINF:-1 tvg-id="iNET" tvg-name="iNET" tvg-logo="https://11.112114.xyz/logo/iNET.png" group-title="韩国综合",iNET
+http://43.164.132.11/kakaotv/get_channel.php?channel=inet
+#EXTINF:-1 tvg-id="儿童TV" tvg-name="儿童TV" tvg-logo="https://11.112114.xyz/logo/儿童TV.png" group-title="韩国综合",儿童TV
+http://43.164.132.11/kakaotv/get_channel.php?channel=kids_tv
+#EXTINF:-1 tvg-id="NHK世界" tvg-name="NHK世界" tvg-logo="https://11.112114.xyz/logo/NHK世界.png" group-title="韩国综合",NHK世界
+http://43.164.132.11/kakaotv/get_channel.php?channel=nhk_world
+#EXTINF:-1 tvg-id="SPOTV Prime" tvg-name="SPOTV Prime" tvg-logo="https://11.112114.xyz/logo/SPOTV Prime.png" group-title="韩国综合",SPOTV Prime
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime
+#EXTINF:-1 tvg-id="SPOTV Prime 2" tvg-name="SPOTV Prime 2" tvg-logo="https://11.112114.xyz/logo/SPOTV Prime 2.png" group-title="韩国综合",SPOTV Prime 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime2
+#EXTINF:-1 tvg-id="SPOTV Prime 1" tvg-name="SPOTV Prime 1" tvg-logo="https://11.112114.xyz/logo/SPOTV Prime 1.png" group-title="韩国综合",SPOTV Prime 1
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime1
+#EXTINF:-1 tvg-id="SBS Plus" tvg-name="SBS Plus" tvg-logo="https://11.112114.xyz/logo/SBS Plus.png" group-title="韩国综合",SBS Plus
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_plus
 #EXTINF:-1 tvg-id="BBC一台" tvg-name="BBC一台" tvg-logo="https://11.112114.xyz/logo/BBC一台.png" group-title="英国综合",BBC一台
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:81:31:53&stream=394415&extension=ts&play_token=BC7bj3eMSi
 #EXTINF:-1 tvg-id="BBC二台" tvg-name="BBC二台" tvg-logo="https://11.112114.xyz/logo/BBC二台.png" group-title="英国综合",BBC二台
