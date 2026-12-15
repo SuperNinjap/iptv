@@ -1,5 +1,5 @@
 {
-  "spider": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
+  "spider": "https://qiniu.gongxueyun.com/upload/8490766/2026-12-14/avatar/559181199_5_1797264407685.jar;md5;1fa180e25248598ccf368fbd4f1b9429",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
     {
@@ -40,13 +40,6 @@
                 ]
             }
     },        
-    {
-            "key": "Guazi",
-            "name": "🍉┆瓜子┆影视",
-            "type": 3,
-            "api": "csp_Guazi",
-            "searchable": 1
-    },
     {
       "key": "httv",
       "name": "🦋 ️┆河豚┆影视",
@@ -102,16 +95,6 @@
       "name": "🦋️┆文才┆影视",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/WC.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },      
-    {
-      "key": "txtv",
-      "name": "🦋️┆藤迅┆影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/SuperNinjap/iptv/main/py/TX.py",
       "ext": "",
       "searchable": 1,
       "quickSearch": 1,
