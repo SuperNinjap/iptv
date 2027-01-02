@@ -1,45 +1,27 @@
 {
-  "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
     {
             "key": "Douban",
-            "name": "🌕️┆片单┆精选",
+            "name": "🐮【免费分享】🐮",
             "type": 3,
-            "api": "csp_PianDan",
-            "searchable": 1,
+            "api": "csp_NewDouBanGuard",
             "indexs": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "home": {
-                    "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
-                    "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
-                }
-            }
-    },     
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+    },
     {
-            "key": "CZ",
-            "name": "🏭┆厂长┆影视",
+            "key": "下饭",
+            "name": "💥下饭┃秒播💥",
             "type": 3,
-            "api": "csp_CZ",
+            "api": "csp_WexAiJuXiaFanGuard",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 0,
-            "ext": {
-                "cookie": "",
-                "username": "",
-                "password": "",
-                "site": [
-                    "https://www.4kcz.com",
-                    "https://www.cz4k.com",
-                    "https://cz01.tv",
-                    "https://cz01.vip",
-                    "https://www.czzy.site",
-                    "https://czzy.top"
-                ]
-            }
-    },        
+            "changeable": 0
+    },
     {
       "key": "httv",
       "name": "🦋 ️┆河豚┆影视",
@@ -129,7 +111,17 @@
       "searchable": 1,
       "quickSearch": 1,
       "category": "综合"
-    },    
+    },           
+    {
+            "key": "西瓜",
+            "name": "🦋 ️┆西瓜┆影视",
+            "type": 3,
+            "api": "csp_Xigua",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,			 
+            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/SuperNinjap/iptv/main/niuma.jar"	
+    },        
     {
             "key": "push_agent",
             "name": "💌┆推送┆接收",
